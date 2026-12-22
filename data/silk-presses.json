@@ -18,7 +18,7 @@
     "description": "A smooth finish with movement, from a straight centre part to soft, rounded ends. We’ll shape your press around how you want to wear it.",
     "price": "Starting at $85",
     "booking": "Book a silk press",
-    "href": "./index.html?preview=booking",
+    "href": "#booking",
     "heading": "Your silk press",
     "included": "Show us where you like your part and how much volume you want at the roots. We’ll check the finish with you before you leave.",
     "items": [

@@ -18,7 +18,7 @@
     "description": "If wash day has started to feel different, tell us what’s changed. We’ll look at how your hair feels from roots to ends and help you choose a treatment.",
     "price": "Price by consultation",
     "booking": "Ask about treatments",
-    "href": "./index.html?preview=booking",
+    "href": "#booking",
     "heading": "What does your hair need?",
     "included": "Walk us through your last wash day, from the products you used to how your hair felt once it dried.",
     "items": [

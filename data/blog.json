@@ -4,5 +4,5 @@
     "description": "Explore styling ideas, hair care routines and stories from the chairs at Caez Studio."
   },
   "chrome": {},
-  "view": "index"
+  "journal": true
 }

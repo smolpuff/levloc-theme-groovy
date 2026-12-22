@@ -45,8 +45,7 @@
   .split-layout { @apply grid gap-block lg:grid-cols-[40%_1fr] lg:gap-x-[8%]; }
   .story-grid { @apply mt-block grid gap-column; }
   .studio-panel { @apply rounded-panel bg-sand px-6 py-10 text-ink sm:p-12 lg:p-16; }
-  #site-header :is(a, button):focus-visible,
-  .sample-hero a:focus-visible {
+  #site-header :is(a, button):focus-visible {
     @apply outline-2 outline-offset-4 outline-clay;
   }
 
@@ -117,41 +116,6 @@
     @apply flex min-h-11 items-center text-[15px]/5 lg:min-h-9;
   }
 
-  .sample-back {
-    @apply inline-flex min-h-11 items-center gap-2 self-start rounded-sm text-sm text-clay underline decoration-clay/35 underline-offset-[5px] hover:decoration-clay;
-  }
-
-  .sample-category {
-    @apply text-xs font-semibold;
-  }
-
-  .sample-hero {
-    @apply flex flex-col overflow-hidden rounded-[22px] bg-sand md:flex-row lg:min-h-[520px] lg:rounded-[28px];
-  }
-
-  .sample-copy {
-    @apply flex min-w-0 flex-col items-start justify-center gap-5 px-6 py-9 sm:px-10 sm:py-12 md:flex-1 lg:gap-6 lg:px-13 lg:py-16;
-  }
-
-  .sample-copy h1 {
-    @apply max-w-[12ch] text-balance;
-  }
-
-  .sample-category {
-    @apply text-clay;
-  }
-
-  .sample-summary {
-    @apply max-w-[35ch];
-  }
-
-  .sample-photo {
-    @apply relative min-h-56 flex-1 bg-sand sm:min-h-72;
-  }
-
-  .sample-photo img {
-    @apply absolute inset-0 size-full object-cover object-center;
-  }
 }
 
 @media (width >= 64rem) {

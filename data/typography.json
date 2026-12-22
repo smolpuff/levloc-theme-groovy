@@ -1,8 +1,8 @@
 {
   "meta": {
+    "noindex": true,
     "title": "Typography | Caez Studio",
     "description": "Type scale and editorial styles for the Caez Studio theme."
   },
-  "chrome": {},
-  "view": "type"
+  "chrome": {}
 }

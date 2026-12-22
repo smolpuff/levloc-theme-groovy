@@ -18,7 +18,7 @@
     "description": "Keep the length you love or try a different shape. We’ll look at how your hair falls, talk through your routine and agree on how much to take off.",
     "price": "Starting at $65",
     "booking": "Book a cut or trim",
-    "href": "./index.html?preview=booking",
+    "href": "#booking",
     "heading": "A trim or a new shape?",
     "included": "Bring a photo of your hair on a good day. Seeing how you style it at home helps us decide where to keep weight and where to bring out more movement.",
     "items": [

@@ -7,44 +7,44 @@
     "services": [
       {
         "slug": "starter-locs",
+        "url": "./starter-locs.html",
         "label": "Locs & maintenance",
         "footer": "Starter locs",
-        "preview": "locs",
         "footerOrder": 2
       },
       {
         "slug": "protective-styles",
+        "url": "./protective-styles.html",
         "label": "Protective styles",
         "footer": "Protective styles",
-        "preview": "protective-styles",
         "footerOrder": 3
       },
       {
         "slug": "silk-presses",
+        "url": "./silk-presses.html",
         "label": "Silk presses",
         "footer": "Silk presses",
-        "preview": "silk-presses",
         "footerOrder": 4
       },
       {
         "slug": "cuts-and-trims",
+        "url": "./cuts-and-trims.html",
         "label": "Cuts & trims",
         "footer": "Cut & Style",
-        "preview": "cuts",
         "footerOrder": 1
       },
       {
         "slug": "colour",
+        "url": "./colour.html",
         "label": "Colour",
         "footer": "Colour",
-        "preview": "colour",
         "footerOrder": 5
       },
       {
         "slug": "treatments",
+        "url": "./treatments.html",
         "label": "Treatments",
         "footer": "Treatments",
-        "preview": "treatments",
         "footerOrder": 6
       }
     ],
@@ -54,31 +54,37 @@
     "occasions": [
       {
         "slug": "weddings",
+        "url": "./weddings.html",
         "label": "Weddings",
         "image": "featured-occasions.jpg"
       },
       {
         "slug": "formal-events",
+        "url": "./formal-events.html",
         "label": "Formal events",
         "image": "service-silk.webp"
       },
       {
         "slug": "graduations",
+        "url": "./graduations.html",
         "label": "Graduations",
         "image": "hero-salon.webp"
       },
       {
         "slug": "photoshoots",
+        "url": "./weddings.html",
         "label": "Photoshoots",
         "image": "testimonial-portrait.webp"
       },
       {
         "slug": "celebrations",
+        "url": "./formal-events.html",
         "label": "Celebrations",
         "image": "service-protective.webp"
       },
       {
         "slug": "group-bookings",
+        "url": "./graduations.html",
         "label": "Group bookings",
         "image": "footer-salon.webp"
       }

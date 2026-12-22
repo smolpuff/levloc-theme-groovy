@@ -5,21 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.meta.title }}</title>
     <meta name="description" content="{{ page.meta.description }}">
-    {% if page.view == 'type' or page.view == 'press' %}<meta name="robots" content="noindex">{% endif %}
+    {% if page.meta.noindex %}<meta name="robots" content="noindex">{% endif %}
     <link rel="stylesheet" href="./assets/header.css">
     <script defer src="./src/header.js"></script>
     <script defer src="./src/reveals.js"></script>
-    {% if page.view != 'type' and page.view != 'press' %}<script defer src="./src/journal.js"></script>{% endif %}
+    {% if page.journal or page.article %}<script defer src="./src/journal.js"></script>{% endif %}
   </head>
   <body id="top" class="min-h-screen bg-cream text-ink">
     {% include "header.html" %}
     {% from "blog/icons.html" import icon %}
     <main class="pt-page">
-      {% if post %}{% include "blog/article.html" %}
-      {% elif page.view == 'press' %}{% include "blog/press.html" %}
-      {% elif page.view == 'author' %}{% include "blog/author.html" %}
-      {% elif page.view == 'index' %}{% include "blog/index.html" %}
-      {% else %}{% include "blog/type.html" %}{% endif %}
+      {% block content %}{% endblock %}
     </main>
     {% include "footer.html" %}
   </body>

@@ -40,7 +40,7 @@
       "email": "book@yoursalon.hair",
       "contact": "Ask a stylist"
     },
-    "href": "./index.html?preview=booking",
+    "href": "#booking",
     "heading": "What to expect at your visit",
     "items": [
       {

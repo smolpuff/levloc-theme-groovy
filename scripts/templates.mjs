@@ -62,15 +62,9 @@ export function renderPage(filename, source) {
     return location ? [{ ...location, hours: chrome.hours, url: './' + file }] : [];
   }).sort((a, b) => a.name.localeCompare(b.name));
   const home = isHome ? page : pageData('index.html');
-  // The demo keeps all labels and cycles through three detail layouts per menu.
   const navigation = home.chrome;
-  for (const menu of [navigation.services, navigation.occasions]) {
-    menu.forEach((item, index) => {
-      item.url = './' + menu[index % 3].slug + '.html';
-    });
-  }
   const services = page.catalog ? navigation[page.catalog].map(item => ({
-    ...pageData(page.catalog === 'services' ? item.slug + '.html' : path.basename(item.url)).service,
+    ...pageData(path.basename(item.url)).service,
     ...item
   })) : [];
   const serviceUrls = Object.fromEntries(navigation.services.map(item => [item.slug, item.url]));
@@ -79,11 +73,11 @@ export function renderPage(filename, source) {
     studio: page.location?.id || '',
     stylists: pageData('about.html').professionals.members
   };
-  const authorSlug = page.article?.author || (page.view === 'author' && path.basename(filename, '.html'));
+  const authorSlug = page.article?.author || (page.author && path.basename(filename, '.html'));
   const author = authorSlug && authorProfile(authorSlug);
-  const posts = isHome || page.view === 'index' || page.view === 'author' ? pageFiles().flatMap(file => {
+  const posts = isHome || page.journal || page.author ? pageFiles().flatMap(file => {
     const entry = pageData(file);
-    if (page.view === 'author' && entry.article?.author !== authorSlug) return [];
+    if (page.author && entry.article?.author !== authorSlug) return [];
     return entry.article ? [journalEntry(file, entry)] : [];
   }).sort((a, b) => b.date.localeCompare(a.date)) : [];
   const categories = [...new Set(posts.map(post => post.category))];

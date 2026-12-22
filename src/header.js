@@ -126,48 +126,6 @@ document.addEventListener("keydown", (event) => {
 
 setMobileMenu(false);
 
-// Sample routes use the same page shell while the real site is being planned.
-const sample = document.querySelector("#sample-page");
-const preview = new URLSearchParams(location.search).get("preview");
-const serviceLink = sample && [...document.querySelectorAll("[data-service-route]")]
-  .find(link => link.dataset.serviceRoute === preview || link.getAttribute("href") === "./" + preview + ".html");
-if (sample && preview === "occasions") location.replace("./occasions.html");
-if (sample && preview === "bridal") location.replace("./weddings.html");
-if (sample && preview === "journal") location.replace("./blog.html");
-if (sample && preview === "hair-services") location.replace("./hair-services.html" + location.hash);
-if (serviceLink) location.replace(serviceLink.href + location.hash);
-if (sample && location.search === "?preview=locations") location.replace("./locations.html");
-const sampleLink = sample && [...document.querySelectorAll('a[href^="?preview="], a[href^="./index.html?preview="]')]
-  .find((link) => link.search === window.location.search);
-
-if (sampleLink) {
-  const label = sampleLink.querySelector("h3") ?? sampleLink;
-  const title = label.textContent.trim().replace(/\s*↗$/, "");
-  const panel = sampleLink.closest(".mega-panel");
-  const photo = panel?.querySelector("[data-featured] img");
-  const copy = sampleLink.querySelector("p")?.textContent;
-  const summary = sample.querySelector(".sample-summary");
-
-  sample.querySelector("h1").textContent = title;
-  document.querySelector("#home-hero").hidden = true;
-  document.querySelector("#pre-services").hidden = true;
-  document.querySelector("#home-after-services").hidden = true;
-  sample.hidden = false;
-  document.title = title + " | Caez Studio";
-  summary.textContent = copy ?? "";
-  summary.hidden = !copy;
-  if (panel) {
-    const category = sample.querySelector(".sample-category");
-    category.textContent = panel.dataset.category;
-    category.hidden = title.toLowerCase().includes(panel.dataset.category.toLowerCase());
-
-    const samplePhoto = sample.querySelector(".sample-photo img");
-    samplePhoto.src = photo.getAttribute("src");
-    samplePhoto.width = photo.width;
-    samplePhoto.height = photo.height;
-  }
-}
-
 // The booking preview ends after the first step and never submits guest data.
 const bookingDialog = document.querySelector("#booking");
 const bookingForm = bookingDialog.querySelector("form");
@@ -249,10 +207,9 @@ bookingDialog.querySelector("[data-close]").addEventListener("click", () => book
 bookingDialog.addEventListener("click", event => {
   if (event.target === bookingDialog) bookingDialog.close();
 });
-if (preview === "booking" || location.hash === "#booking") {
+if (location.hash === "#booking") {
   const url = new URL(location.href);
-  url.searchParams.delete("preview");
-  if (url.hash === "#booking") url.hash = "";
+  url.hash = "";
   history.replaceState(history.state, "", url);
   openBooking();
 }

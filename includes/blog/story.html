@@ -1,12 +1,12 @@
 {% from "blog/icons.html" import icon %}
-<article data-reveal {% if page.view == 'index' %}{% if loop.first %}data-lead{% endif %} data-search="{% for part in post.sections %}{{ part.heading }} {{ part.paragraphs | join(' ') }} {% if part.list %}{{ part.list | join(' ') }}{% endif %} {% endfor %}"{% endif %} data-story="{{ post.category }}" class="story min-w-0 font-switzer {% if isHome %}md:even:[--reveal-delay:70ms] md:last:[--reveal-delay:140ms]{% endif %}">
+<article data-reveal {% if page.journal %}{% if loop.first %}data-lead{% endif %} data-search="{% for part in post.sections %}{{ part.heading }} {{ part.paragraphs | join(' ') }} {% if part.list %}{{ part.list | join(' ') }}{% endif %} {% endfor %}"{% endif %} data-story="{{ post.category }}" class="story min-w-0 font-switzer {% if isHome %}md:even:[--reveal-delay:70ms] md:last:[--reveal-delay:140ms]{% endif %}">
   <a href="{{ post.url }}" class="group/story block">
     <div class="story-photo overflow-hidden rounded-[20px] bg-sand {% if isHome %}aspect-[407/190]{% else %}aspect-[4/3]{% endif %}">
       <img src="./assets/{{ post.image }}" style="object-position:{{ post.position }}" alt="" loading="lazy" class="size-full object-cover motion-safe:transition-transform motion-safe:duration-500 group-hover/story:scale-105">
     </div>
     <div class="story-text mt-copy">
       <p class="flex flex-wrap items-center gap-4 text-sm text-ink/75">{% include "blog/category.html" %} <time datetime="{{ post.date }}">{{ post.dateLabel }}</time></p>
-      {% if isHome or page.view == "author" %}<h3 class="story-heading mt-3 flex items-start justify-between gap-3 type-item">{{ post.title }} {{ icon('arrow') }}</h3>
+      {% if isHome or page.author %}<h3 class="story-heading mt-3 flex items-start justify-between gap-3 type-item">{{ post.title }} {{ icon('arrow') }}</h3>
       {% else %}<h2 class="story-heading mt-3 flex items-start justify-between gap-3 type-item">{{ post.title }} {{ icon('arrow') }}</h2>{% endif %}
       <p class="mt-3 type-body">{{ post.summary }}</p>
     </div>

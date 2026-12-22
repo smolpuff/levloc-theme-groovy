@@ -38,7 +38,7 @@
                           <h2 id="hair-title" class="mb-2 text-base font-semibold lg:sr-only">Explore hair services</h2>
                           <ul class="mega-links">
                             {% for item in navigation.services %}
-                            <li><a href="{{ item.url }}" data-service-route="{{ item.preview }}"><span data-nav-label>{{ item.label }}</span></a></li>
+                            <li><a href="{{ item.url }}"><span data-nav-label>{{ item.label }}</span></a></li>
                             {% endfor %}
                           </ul>
                           <a class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm hover:text-clay" href="./hair-services.html"><span data-nav-label>View all hair services</span> <span data-icon="up-right" aria-hidden="true">↗</span></a>
@@ -73,7 +73,7 @@
                           <h2 id="occasions-title" class="mb-2 text-base font-semibold lg:sr-only">Explore occasion styling</h2>
                           <ul class="mega-links">
                             {% for item in navigation.occasions %}
-                            <li><a href="{{ item.url }}" data-service-route="{{ item.slug }}"><span data-nav-label>{{ item.label }}</span></a></li>
+                            <li><a href="{{ item.url }}"><span data-nav-label>{{ item.label }}</span></a></li>
                             {% endfor %}
                           </ul>
                           <a class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm hover:text-clay" href="./occasions.html"><span data-nav-label>View all occasions</span> <span data-icon="up-right" aria-hidden="true">↗</span></a>

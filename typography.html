@@ -1,1 +1,4 @@
-{% include "blog/page.html" %}
+{% extends "blog/page.html" %}
+{% block content %}
+  {% include "blog/type.html" %}
+{% endblock %}

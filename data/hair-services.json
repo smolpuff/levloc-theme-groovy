@@ -11,7 +11,7 @@
     "image": "featured-hair.jpg",
     "alt": "",
     "booking": "Book an appointment",
-    "href": "./index.html?preview=booking"
+    "href": "#booking"
   },
   "catalog": "services"
 }

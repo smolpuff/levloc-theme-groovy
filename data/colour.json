@@ -18,7 +18,7 @@
     "description": "From a root touch-up to a change of shade, we’ll plan your colour around your starting point and how often you want to come back.",
     "price": "Price by consultation",
     "booking": "Ask about colour",
-    "href": "./index.html?preview=booking",
+    "href": "#booking",
     "heading": "Choosing your shade",
     "included": "Bring a photo in natural light and tell us what colour you’ve used before, including anything you applied at home.",
     "items": [
