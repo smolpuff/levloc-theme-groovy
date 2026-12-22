@@ -1,0 +1,21 @@
+{
+  "view": "author",
+  "author": "Nia Brooks",
+  "meta": {
+    "title": "Nia Brooks | Studio Journal | Caez Studio",
+    "description": "Read articles by Nia Brooks from the Caez Studio team."
+  },
+  "chrome": {},
+  "links": [
+    {
+      "icon": "news",
+      "label": "In the news",
+      "url": "./studio-in-the-news.html#nia-brooks"
+    },
+    {
+      "icon": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/instagram/"
+    }
+  ]
+}

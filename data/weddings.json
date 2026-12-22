@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Wedding styling | Caez Studio",
+    "description": "Bring your veil, a picture of your neckline and a couple of looks you love. We’ll try them together and see how they feel when you move."
+  },
+  "chrome": {},
+  "service": {
+    "layout": "steps",
+    "accent": "styling",
+    "image": "featured-occasions.jpg",
+    "alt": "A client and stylist looking in the mirror",
+    "description": "Bring your veil, a picture of your neckline and a couple of looks you love. We’ll try them together and see how they feel when you move.",
+    "booking": "Book a bridal trial",
+    "price": "Price by consultation",
+    "heading": "From trial to aisle",
+    "included": "We’ll work back from the time you need to leave, with room for makeup, getting dressed and those first photos.",
+    "items": [
+      {
+        "name": "The trial",
+        "description": "Try a few placements for your pins or veil. Take a photo from each side to see how the shape frames your face."
+      },
+      {
+        "name": "The schedule",
+        "description": "Tell us who else is getting ready with you. We’ll plan an order and work out when each person should arrive."
+      },
+      {
+        "name": "The morning",
+        "description": "We’ll recreate your chosen look, secure your accessories and show someone you trust how to remove the veil."
+      }
+    ],
+    "questions": [
+      {
+        "question": "When should I book a trial?",
+        "answer": "Once you know your neckline and have chosen your accessories, we can try the whole look together."
+      },
+      {
+        "question": "Can my wedding party come too?",
+        "answer": "Send the date, number of people and your ceremony time so we can check the schedule."
+      },
+      {
+        "question": "What should I bring?",
+        "answer": "Pack the veil, combs or pins you’ll wear and a photo of your outfit."
+      }
+    ],
+    "title": "Wedding",
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "contact": "Ask a stylist"
+    }
+  }
+}

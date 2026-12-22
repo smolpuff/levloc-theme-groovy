@@ -1,0 +1,21 @@
+<article>
+  <header class="home-hero">
+    <div data-reveal="fade" class="hero-scene journal-hero">
+      <div class="hero-photo"><img src="./assets/footer-salon.webp" alt=""></div>
+      <h1 class="journal-title type-overlay" data-studio-name><span>An open chair </span><span>at Caez Studio</span></h1>
+    </div>
+  </header>
+  <div class="mx-auto max-w-[68ch] px-4 sm:px-8">
+    <div data-reveal>
+      <p class="flex items-center gap-2 font-medium text-clay">{{ icon('news') }} The Neighborhood Edit</p>
+      <p class="type-lead mt-copy">On Sunday morning, Caez Studio opened its doors for two hours of free consultations. We pulled up a chair and listened in on four conversations.</p>
+    </div>
+    {% for interview in page.interviews %}
+    <section id="{{ interview.slug }}" class="mt-block scroll-mt-28">
+      <a class="inline-flex items-center gap-2 font-medium text-clay hover:underline" href="./{{ interview.slug }}.html">{{ interview.name }} {{ icon('arrow') }}</a>
+      <h2 class="type-subhead mt-2">{{ interview.question }}</h2>
+      <p class="mt-copy text-lg/8">{{ interview.answer }}</p>
+    </section>
+    {% endfor %}
+  </div>
+</article>

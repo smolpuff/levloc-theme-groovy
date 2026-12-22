@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.meta.description }}">
+    <title>{{ page.meta.title }}</title>
+    <link rel="stylesheet" href="./assets/header.css">
+    <script defer src="./src/header.js"></script>
+    <script defer src="./src/reveals.js"></script>
+    <script defer src="./src/contact.js"></script>
+  </head>
+  <body id="top" class="min-h-screen bg-cream text-ink">
+    {% include "header.html" %}
+    <main class="pt-page site-wrap">
+      <div class="split-layout items-start">
+        <div class="max-lg:contents">
+          <div data-reveal="left">
+          <h1 class="type-display">Get in <em>touch</em></h1>
+          <p class="mt-copy type-lead">{{ page.contact.intro }}</p>
+          <address class="mt-copy flex flex-col items-start gap-1 text-xl not-italic">
+            <a class="underline underline-offset-4 hover:text-clay" href="mailto:{{ navigation.email }}">{{ navigation.email }}</a>
+            <a class="hover:text-clay" href="tel:{{ navigation.telephone }}">{{ navigation.phone }}</a>
+          </address>
+          </div>
+          {% for studio in locations %}
+          <section data-reveal data-studio="{{ studio.id }}" {% if studio.id != page.contact.mainStudio %}hidden{% endif %} class="max-lg:order-last lg:mt-block">
+            <img src="./assets/{{ studio.image }}" alt="{{ studio.imageAlt }}" class="aspect-[5/2] w-full rounded-[24px] object-cover">
+            <h2 class="mt-copy type-subhead"><a class="hover:text-clay" href="{{ studio.url }}">{{ studio.name }} ↗</a></h2>
+            <a class="mt-2 [display:inline-block] underline underline-offset-4 hover:text-clay" href="{{ studio.visit.directionsUrl }}">{{ studio.address }}</a>
+            <dl class="mt-4 divide-y divide-ink/15">
+              {% for entry in studio.hours %}
+              <div class="flex justify-between gap-4 py-2"><dt>{{ entry.days }}</dt><dd>{{ entry.time }}</dd></div>
+              {% endfor %}
+            </dl>
+          </section>
+          {% endfor %}
+        </div>
+        {% include "contact/form.html" %}
+      </div>
+      {% include "service-detail/faq.html" %}
+    </main>
+    {% include "footer.html" %}
+  </body>
+</html>

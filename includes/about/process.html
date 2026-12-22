@@ -1,0 +1,41 @@
+{% set process = page.process %}
+<section id="process" aria-label="{{ process.title }}" class="site-wrap mt-section text-cream">
+  <div data-panel class="relative isolate flex flex-col rounded-[32px] px-5 py-8 sm:px-12 lg:px-[6.2%] lg:py-12">
+    <div data-backdrop class="absolute inset-0 -z-1 overflow-hidden rounded-[32px] bg-ink">
+      <img class="size-full object-cover" src="./assets/footer-salon.webp" alt="">
+      <div class="absolute inset-0 bg-[#0c141c]/65"></div>
+    </div>
+    <div data-process-copy class="flex flex-1 flex-col">
+      <div data-intro>
+        <h2 class="type-section">{{ process.title }}</h2>
+        <p hidden class="mt-4 max-w-[417px] type-support text-[#15272e] sm:ml-1">{{ process.description }}</p>
+      </div>
+      <div data-counter hidden class="mt-5 flex max-w-[496px] items-center gap-5 text-lg/8 font-medium text-white sm:ml-4">
+        <span>01 / 0{{ process.steps.length }}</span>
+        <div class="h-0.5 flex-1 bg-cream/40"><div class="h-full origin-left bg-cream"></div></div>
+        {% set processArrows = true %}
+        {% include "components/carousel-arrows.html" %}
+      </div>
+      <ol class="mt-12 grid gap-10 sm:ml-4">
+        {% for step in process.steps %}
+        <li class="flex items-start gap-3 sm:gap-5">
+          <span class="grid size-10 shrink-0 place-items-center rounded-full border border-cream font-serif font-normal text-2xl sm:size-[53px] sm:text-[40px]/none">{{ loop.index }}</span>
+          <div>
+            <h3 class="type-subhead">{{ step.title }}</h3>
+            <p class="mt-4 max-w-[417px] type-support sm:ml-1">{{ step.body }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    <div data-process-dots hidden role="group" aria-label="Process steps" class="absolute inset-x-0 flex justify-center sm:top-full sm:px-4">
+      {% for step in process.steps %}
+      <button data-carousel-dot type="button" aria-label="Step {{ loop.index }} of {{ loop.length }}, {{ step.title }}" aria-current="{{ 'true' if loop.first else 'false' }}"><span></span></button>
+      {% endfor %}
+    </div>
+    <div data-visit class="mt-12 max-w-[519px] rounded-[18px] bg-sand p-6 text-ink">
+      <h3 class="type-subhead">{{ process.closing }}</h3>
+      <p class="mt-4 type-support text-[#15272e]">{{ process.description }}</p>
+    </div>
+  </div>
+</section>

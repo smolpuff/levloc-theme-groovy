@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Braids for your daily routine | Caez Studio",
+    "description": "Think through your commute, workouts and bedtime routine before choosing braid length, parting and size."
+  },
+  "chrome": {},
+  "article": {
+    "lines": [
+      "Braids for",
+      "your daily routine"
+    ],
+    "title": "Braids for your daily routine",
+    "date": "2026-11-15",
+    "category": "Hair care",
+    "image": "service-protective.webp",
+    "position": "50% 45%",
+    "service": "protective-styles",
+    "label": "Explore protective styles",
+    "sections": [
+      {
+        "id": "weekday",
+        "heading": "Walk through a weekday",
+        "paragraphs": [
+          "Think about the first thing you do with your hair in the morning. Maybe you put on a headset for work, tuck it into a cap or gather everything into a bun before heading out. Start there when you talk to your braider.",
+          "A photo shows us a finished style from one angle. Knowing you wear a bike helmet twice a day tells us something just as useful about where you’ll want the braids to sit."
+        ],
+        "toc": "Daily habits"
+      },
+      {
+        "id": "length",
+        "heading": "Choose the length while seated",
+        "paragraphs": [
+          "Long braids can look completely different when you sit down. If you spend most of the day at a desk, think about where the ends will land against the back of your chair.",
+          "Ask your stylist to hold a sample at two lengths. Take a look from the side, then bring it forward over your shoulder. An extra few inches can make a big difference to how you gather the ends."
+        ],
+        "toc": "Braid length"
+      },
+      {
+        "id": "comfort",
+        "heading": "Check the fit early",
+        "paragraphs": [
+          "Speak up if a section feels uncomfortable. It’s much easier to adjust the first few braids while your stylist is working in that area.",
+          "These small checks can help you explain what you want to change."
+        ],
+        "list": [
+          "Try pulling the first few braids back as if you were tying a ponytail.",
+          "Check where the ends land when you sit down.",
+          "Slip on your glasses or headphones and see how the braids sit around your ears."
+        ],
+        "toc": "Fit and tension"
+      },
+      {
+        "id": "bedtime",
+        "heading": "Plan for the end of the day",
+        "paragraphs": [
+          "Before you head home, ask your stylist to show you how to gather the braids loosely for sleep. If you already have a favourite bonnet or scarf, bring it along so you can try it over the finished style.",
+          "Take a note of the length and part size you chose. The next time you book, you can keep the details that worked and change the ones you found yourself adjusting every morning."
+        ],
+        "toc": "At bedtime"
+      }
+    ],
+    "author": "jordan-ellis",
+    "photo": {
+      "image": "featured-hair.jpg",
+      "alt": "A close look at a stylist working a small section of hair."
+    }
+  }
+}

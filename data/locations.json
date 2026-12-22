@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Our Locations | Caez Studio",
+    "description": "Find your nearest Caez Studio in Chicago. Search by city, neighborhood, or ZIP, and view each studio’s hours, map, and contact details."
+  },
+  "chrome": {
+    "phone": "+1 (312) 555-0148",
+    "mobilePhone": "(312) 555-0148",
+    "telephone": "+13125550148",
+    "email": "hello@sundaystudio.example",
+    "locationUrl": "location.html",
+    "locationLabel": "Chicago, Illinois",
+    "neighborhood": "Lincoln Park, Chicago",
+    "hoursTitle": "Studio hours",
+    "hours": [
+      {
+        "days": "Tuesday–Friday",
+        "time": "10am–7pm"
+      },
+      {
+        "days": "Saturday",
+        "time": "9am–5pm"
+      },
+      {
+        "days": "Sunday–Monday",
+        "time": "Rest & recharge"
+      }
+    ],
+    "hoursSummary": "Tue–Fri 10am–7pm · Sat 9am–5pm",
+    "isStudio": false,
+    "studio": "The Studio"
+  },
+  "directory": {
+    "heading": [
+      "Find your",
+      "studio."
+    ],
+    "description": "Two Chicago studios. The same thoughtful approach, a different team in every chair. Find the one that fits your day.",
+    "searchLabel": "Find a Caez Studio",
+    "queryLabel": "City, neighborhood, or US ZIP code",
+    "placeholder": "City, neighborhood or ZIP",
+    "radiusLabel": "Radius (miles)",
+    "radius": 10,
+    "submitLabel": "Search studios",
+    "locateLabel": "Use my location",
+    "notice": "Use a ZIP code or your location to filter by distance.",
+    "resultsLabel": "Studio search results",
+    "helpLabel": "Need a hand choosing?",
+    "helpHref": "./contact.html",
+    "detailsLabel": "Studio details & hours",
+    "emptyTitle": "No studios found.",
+    "emptyCopy": "Try a larger radius, a different ZIP code, or clear your search to see all studios.",
+    "clearLabel": "Show all studios",
+    "disclaimer": "Sample studio locations and contact details. Distances use ZIP-code and neighborhood centers, not driving routes.",
+    "radiusOptions": [
+      {
+        "value": 1,
+        "label": "1 mile"
+      },
+      {
+        "value": 2,
+        "label": "2 miles"
+      },
+      {
+        "value": 5,
+        "label": "5 miles"
+      },
+      {
+        "value": 10,
+        "label": "10 miles"
+      },
+      {
+        "value": 25,
+        "label": "25 miles"
+      },
+      {
+        "value": 50,
+        "label": "50 miles"
+      },
+      {
+        "value": 100,
+        "label": "100 miles"
+      }
+    ]
+  },
+  "search": {
+    "lookupUrl": "https://api.zippopotam.us/us/",
+    "zipOrigins": {
+      "60607": {
+        "latitude": 41.8721,
+        "longitude": -87.6578
+      },
+      "60614": {
+        "latitude": 41.9229,
+        "longitude": -87.6483
+      },
+      "60657": {
+        "latitude": 41.9399,
+        "longitude": -87.6528
+      }
+    },
+    "messages": {
+      "initial": "Use a ZIP code or your location to filter by distance.",
+      "zipPrompt": "Choose Search studios to look up this ZIP code.",
+      "invalidZip": "Enter a valid 5-digit US ZIP code, or a city or neighborhood name.",
+      "loading": "Looking up ZIP {zip}…",
+      "zipSuccess": "Showing studios within {radius} miles of ZIP {zip}, nearest first. Distances are approximate.",
+      "geoSuccess": "Showing studios within {radius} miles of your location, nearest first. Distances are approximate.",
+      "notFound": "That US ZIP code was not found. Check it and try again.",
+      "lookupFailed": "We couldn’t look up that ZIP code. Check your connection and try again, or search by neighborhood.",
+      "geoUnavailable": "Location isn’t available in this browser. Search by ZIP code instead.",
+      "geoWaiting": "Waiting for your location. Your browser may ask for permission.",
+      "geoLoading": "Finding your location…",
+      "geoDenied": "Location access wasn’t allowed. Search by ZIP code or neighborhood instead.",
+      "geoFailed": "We couldn’t find your location. Search by ZIP code instead.",
+      "radiusInvalid": "Choose a radius from the available options.",
+      "distance": "Approx. {distance} mi away",
+      "count": "{count} {studios}",
+      "studio": "studio",
+      "studios": "studios",
+      "countRadius": "{count} {studios} within {radius} mi · nearest first"
+    }
+  },
+  "cta": {
+    "heading": "Not sure where to start?",
+    "button": "Talk to Caez",
+    "href": "./contact.html"
+  }
+}

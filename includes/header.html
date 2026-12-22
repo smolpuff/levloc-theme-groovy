@@ -1,0 +1,116 @@
+    <header id="site-header"
+      class="group sticky top-0 z-10 h-20 translate-y-[var(--header-offset,0px)] [--header-gutter:1rem] sm:[--header-gutter:2rem]
+        motion-safe:transition-[translate] motion-safe:duration-220 motion-safe:ease-out data-[mobile-open]:translate-y-0
+        has-[[data-open]]:translate-y-0 has-[:focus-visible]:translate-y-0">
+      <div data-nav-surface class="absolute inset-x-[var(--header-gutter)] top-2 mx-auto max-w-[1376px] rounded-[20px] bg-cream
+        group-data-[compact]:ring-1 group-data-[compact]:ring-ink/10 group-data-[compact]:shadow-[0_8px_28px_-10px_rgba(5,31,67,0.26)]
+        motion-safe:transition-shadow motion-safe:duration-220">
+        <div class="navbar relative mx-auto h-16 min-h-0 justify-between p-0 group-data-[compact]:px-2 sm:group-data-[compact]:px-4 lg:group-data-[compact]:px-5 motion-safe:transition-[padding] motion-safe:duration-220 motion-safe:ease-out">
+          <div class="flex min-h-[42px] flex-1 items-center max-lg:relative max-lg:z-10">
+            <a class="inline-flex shrink-0 items-center py-1" href="./index.html" aria-label="Caez Studio home">
+              <img src="./assets/caez-studio.svg" alt="Caez Studio" width="158" height="25">
+            </a>
+          </div>
+
+          <button class="btn btn-ghost relative z-10 size-11 gap-0 rounded-full border border-ink/20 p-0 text-ink lg:hidden!" type="button" id="menu-toggle"
+            aria-label="Open menu" aria-expanded="false" aria-controls="navigation-shell">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <div id="navigation-shell" class="navigation-shell" data-lenis-prevent>
+            <nav id="primary-nav" aria-label="Primary" class="lg:w-[452px] lg:shrink-0">
+              <button id="nav-back" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sm text-clay lg:hidden" type="button" hidden>
+                <span data-icon="left" aria-hidden="true">←</span> Back to menu
+              </button>
+              <ul id="primary-links" class="flex flex-col text-[15px]/[18px] max-lg:[&>li]:border-b max-lg:[&>li]:border-ink/12 lg:flex-row lg:items-center lg:gap-x-[29px]">
+                <li class="nav-branch lg:w-[119px] lg:shrink-0">
+                  <button class="nav-item" type="button" aria-expanded="false" aria-controls="hair-menu" data-mega-toggle>
+                    <span data-nav-label>Hair Services</span>
+                    <img class="chevron" src="./assets/chevron.svg" alt="" width="9" height="6">
+                  </button>
+
+                  <section class="mega-panel" id="hair-menu" aria-labelledby="hair-title" data-category="Hair Services" inert>
+                    <div class="min-h-0 overflow-hidden lg:overflow-visible">
+                      <div class="mega-layout">
+                        <div class="min-w-0 lg:flex-1">
+                          <h2 id="hair-title" class="mb-2 text-base font-semibold lg:sr-only">Explore hair services</h2>
+                          <ul class="mega-links">
+                            {% for item in navigation.services %}
+                            <li><a href="{{ item.url }}" data-service-route="{{ item.preview }}"><span data-nav-label>{{ item.label }}</span></a></li>
+                            {% endfor %}
+                          </ul>
+                          <a class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm hover:text-clay" href="./hair-services.html"><span data-nav-label>View all hair services</span> <span data-icon="up-right" aria-hidden="true">↗</span></a>
+                        </div>
+
+                        <a data-featured class="group/feature flex min-w-0 items-center gap-4 border-ink/15 max-lg:border-t max-lg:pt-5 lg:w-[40%] lg:gap-5 lg:border-l lg:pl-8" href="./starter-locs.html">
+                          <div class="relative w-1/4 max-w-32 shrink-0 self-stretch overflow-hidden rounded-xl sm:w-32">
+                            <img class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-500 group-hover/feature:scale-105" src="./assets/featured-hair.jpg" alt="" width="620" height="393">
+                          </div>
+                          <div class="flex min-w-0 flex-col items-start gap-1.5">
+                            <span class="sr-only">Featured service</span>
+                            <h3 class="text-[15px]/5 font-semibold">Starter locs</h3>
+                            <p class="text-sm/5 text-ink/80">Start your loc journey with a style that suits your natural texture.</p>
+                            <span class="mt-1 inline-flex items-center gap-2 text-sm leading-snug"><span data-nav-label>Explore starter locs</span> <span data-icon="up-right" aria-hidden="true">↗</span></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </section>
+                </li>
+
+                <li class="nav-branch lg:w-[100px] lg:shrink-0">
+                  <button class="nav-item" type="button" aria-expanded="false" aria-controls="occasions-menu" data-mega-toggle>
+                    <span data-nav-label>Occasions</span>
+                    <img class="chevron" src="./assets/chevron.svg" alt="" width="9" height="6">
+                  </button>
+
+                  <section class="mega-panel" id="occasions-menu" aria-labelledby="occasions-title" data-category="Occasions" inert>
+                    <div class="min-h-0 overflow-hidden lg:overflow-visible">
+                      <div class="mega-layout">
+                        <div class="min-w-0 lg:flex-1">
+                          <h2 id="occasions-title" class="mb-2 text-base font-semibold lg:sr-only">Explore occasion styling</h2>
+                          <ul class="mega-links">
+                            {% for item in navigation.occasions %}
+                            <li><a href="{{ item.url }}" data-service-route="{{ item.slug }}"><span data-nav-label>{{ item.label }}</span></a></li>
+                            {% endfor %}
+                          </ul>
+                          <a class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm hover:text-clay" href="./occasions.html"><span data-nav-label>View all occasions</span> <span data-icon="up-right" aria-hidden="true">↗</span></a>
+                        </div>
+
+                        <a data-featured class="group/feature flex min-w-0 items-center gap-4 border-ink/15 max-lg:border-t max-lg:pt-5 lg:w-[40%] lg:gap-5 lg:border-l lg:pl-8" href="./weddings.html">
+                          <div class="relative w-1/4 max-w-32 shrink-0 self-stretch overflow-hidden rounded-xl sm:w-32">
+                            <img class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-500 group-hover/feature:scale-105" src="./assets/featured-occasions.jpg" alt="" width="1376" height="608">
+                          </div>
+                          <div class="flex min-w-0 flex-col items-start gap-1.5">
+                            <span class="sr-only">Featured occasion</span>
+                            <h3 class="text-[15px]/5 font-semibold">Bridal styling</h3>
+                            <p class="text-sm/5 text-ink/80">Plan your wedding-day look with a styling trial and time to make it your own.</p>
+                            <span class="mt-1 inline-flex items-center gap-2 text-sm leading-snug"><span data-nav-label>Explore bridal styling</span> <span data-icon="up-right" aria-hidden="true">↗</span></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </section>
+                </li>
+
+                <li class="lg:w-[69px] lg:shrink-0"><a class="nav-item" href="./locations.html"><span data-nav-label>Locations</span></a></li>
+                <li><a class="nav-item" href="./about.html"><span data-nav-label>{{ navigation.studio }}</span></a></li>
+                <li class="lg:hidden"><a class="nav-item" href="./blog.html"><span data-nav-label>Blog</span></a></li>
+              </ul>
+            </nav>
+
+            <div id="header-booking" class="mt-7 flex max-sm:flex-col max-sm:gap-2 lg:mt-0 lg:flex-1 lg:justify-end">
+              <a class="btn min-h-11 w-full lg:max-w-[207px] gap-2 rounded-[14px] border-0 bg-ink p-0 text-[14px]/[18px] font-normal! text-white shadow-none text-shadow-none! hover:bg-ink/90 lg:min-h-0 lg:h-[42px]" href="#booking" aria-haspopup="dialog" aria-controls="booking">
+                Book an appointment
+                <span data-icon="up-right" class="relative block h-[14px] w-3 shrink-0 overflow-hidden" aria-hidden="true">
+                  <img class="absolute right-0 block max-w-none" src="./assets/booking-label.svg" alt="" width="154" height="14">
+                </span>
+              </a>
+              <a class="flex min-h-11 items-center justify-center text-base font-medium text-ink hover:underline sm:hidden" href="tel:{{ navigation.telephone }}">{{ navigation.phone }}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>

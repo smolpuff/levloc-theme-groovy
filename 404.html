@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <base href="/404.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>{{ page.meta.title }}</title>
+    <link rel="stylesheet" href="./assets/header.css">
+    <script defer src="./src/header.js"></script>
+    <script defer src="./src/reveals.js"></script>
+  </head>
+  <body id="top" class="min-h-screen bg-cream text-ink">
+    {% include "header.html" %}
+    <main class="pt-page site-wrap">
+      <div class="studio-panel grid items-center gap-block lg:grid-cols-2 lg:gap-column">
+        <svg data-reveal="left" class="mx-auto w-full max-w-[620px]" viewBox="0 0 560 395" fill="none" aria-hidden="true">
+          <text x="280" y="265" text-anchor="middle" class="font-serif" font-size="292" fill="currentColor">404</text>
+          <g stroke="var(--color-clay)" stroke-linecap="round" stroke-width="3">
+            <path d="M6 314 C88 265 175 361 252 311 S267 245 268 301 S381 357 413 305"/>
+            <path d="M431 290 Q484 246 548 295"/>
+            <g transform="translate(424 296) rotate(-32)">
+              <g class="snip">
+                <ellipse cx="-18" cy="57" rx="12" ry="16"/>
+                <path d="M-13 42 21-70 Q29-50 0 0" fill="var(--color-clay)"/>
+              </g>
+              <g class="snip">
+                <ellipse cx="18" cy="57" rx="12" ry="16"/>
+                <path d="M13 42 -21-70 Q-29-50 0 0" fill="var(--color-clay)"/>
+              </g>
+              <circle r="5" fill="var(--color-sand)"/>
+            </g>
+          </g>
+        </svg>
+        <div data-reveal>
+          <h1 class="type-display"><span class="sr-only">404. </span>We cut a <em>little</em> too much.</h1>
+          <p class="type-lead mt-copy max-w-[36ch]">We can’t find that page. Let’s get you back to the studio.</p>
+          <div class="mt-block flex flex-wrap items-center gap-6">
+            <a href="./index.html" class="btn studio-btn">Back home <span data-icon="right" aria-hidden="true">→</span></a>
+            <a href="./hair-services.html" class="underline underline-offset-4 hover:text-clay">Browse services</a>
+          </div>
+        </div>
+      </div>
+    </main>
+    {% include "footer.html" %}
+  </body>
+</html>

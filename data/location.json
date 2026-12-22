@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "Lincoln Park Studio | Caez Studio",
+    "description": "Visit the Caez Studio Lincoln Park example location. View its map, opening hours, and direct studio contact details."
+  },
+  "chrome": {
+    "phone": "(312) 555-0148",
+    "mobilePhone": "(312) 555-0148",
+    "telephone": "+13125550148",
+    "email": "lincolnpark@sundaystudio.example",
+    "locationUrl": "location.html",
+    "locationLabel": "Lincoln Park, Chicago",
+    "neighborhood": "Lincoln Park, Chicago",
+    "hoursTitle": "Lincoln Park hours",
+    "hours": [
+      {
+        "days": "Tuesday–Friday",
+        "time": "10am–7pm"
+      },
+      {
+        "days": "Saturday",
+        "time": "9am–5pm"
+      },
+      {
+        "days": "Sunday–Monday",
+        "time": "Rest & recharge"
+      }
+    ],
+    "hoursSummary": "Tuesday–Friday 10am–7pm · Saturday 9am–5pm · Sunday–Monday Rest & recharge",
+    "isStudio": true,
+    "studio": "The Studio"
+  },
+  "location": {
+    "id": "lincoln-park",
+    "name": "Lincoln Park",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60614",
+    "latitude": 41.9214,
+    "longitude": -87.6513,
+    "description": "Our original studio. A bright, easygoing neighborhood studio for your regular refresh or the change you’ve been thinking about.",
+    "address": "1000 W Webster Ave, Chicago, IL 60614",
+    "image": "lincoln-park.jpg",
+    "imageAlt": "Sample salon interior for Caez Studio Lincoln Park",
+    "phone": "(312) 555-0148",
+    "telephone": "+13125550148",
+    "email": "lincolnpark@sundaystudio.example",
+    "bookingName": "Lincoln Park",
+    "intro": {
+      "brand": "Caez Studio",
+      "bookLabel": "Book Lincoln Park",
+      "contactLabel": "Contact this studio"
+    },
+    "visit": {
+      "heading": "Hours & directions",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1000%20W%20Webster%20Ave%2C%20Chicago%2C%20IL%2060614",
+      "directionsLabel": "Open directions",
+      "mapUrl": "https://www.openstreetmap.org/export/embed.html?bbox=-87.6693%2C41.9094%2C-87.6333%2C41.9334&layer=mapnik&marker=41.9214%2C-87.6513",
+      "mapTitle": "Map of the Lincoln Park neighborhood in Chicago",
+      "mapCaption": "Sample studio address · Map shows the approximate neighborhood center.",
+      "hours": [
+        {
+          "day": "Monday",
+          "time": "Closed"
+        },
+        {
+          "day": "Tuesday",
+          "time": "10am–7pm"
+        },
+        {
+          "day": "Wednesday",
+          "time": "10am–7pm"
+        },
+        {
+          "day": "Thursday",
+          "time": "10am–7pm"
+        },
+        {
+          "day": "Friday",
+          "time": "10am–7pm"
+        },
+        {
+          "day": "Saturday",
+          "time": "9am–5pm"
+        },
+        {
+          "day": "Sunday",
+          "time": "Closed"
+        }
+      ],
+      "hoursNote": "Chicago local time. Contact the studio to confirm holiday hours."
+    },
+    "contact": {
+      "heading": [
+        "Straight to",
+        "the Lincoln Park team."
+      ],
+      "description": "For an existing appointment, a service question, or a little help before you arrive, contact this studio directly.",
+      "writeLabel": "Write to Lincoln Park",
+      "callLabel": "Call this studio",
+      "emailLabel": "Email this studio",
+      "note": "Need to change an appointment soon? Calling the studio is the best place to start."
+    },
+    "before": {
+      "heading": [
+        "Before you",
+        "head over."
+      ],
+      "paragraphs": [
+        "Bring your references, your questions, or just yourself. If you’re not sure what to book, start with a consultation and we’ll talk through the options.",
+        "Questions about step-free access, arrival, or parking? Ask the Lincoln Park team before your visit so we can help you plan."
+      ],
+      "links": [
+        {
+          "label": "Explore services",
+          "href": "./index.html#pre-services"
+        },
+        {
+          "label": "Meet our artists",
+          "href": "./about.html#professionals"
+        }
+      ]
+    },
+    "stateName": "Illinois",
+    "map": "lincoln-park-map.svg",
+    "booking": "./contact.html?studio=lincoln-park&topic=appointment#contactForm"
+  },
+  "cta": {
+    "heading": "Your next visit in Lincoln Park.",
+    "button": "Book this studio",
+    "href": "./contact.html?studio=lincoln-park&topic=appointment#contactForm",
+    "image": "lincoln-park.jpg"
+  }
+}

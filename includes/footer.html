@@ -1,0 +1,59 @@
+    <footer id="site-footer" class="mx-auto mt-section max-w-[1440px] px-4 font-switzer sm:px-8">
+      {% set contact = navigation %}
+      {% set email = contact.email %}
+      {% set phone = contact.phone %}
+      {% set telephone = contact.telephone %}
+      {% include "components/closing-cta.html" %}
+
+      <div class="relative isolate mt-4 lg:mt-section overflow-hidden px-0 pb-4 text-[#15272e] lg:px-1.5">
+        {% include "components/footer-wordmark.html" %}
+        <details id="footer-select" class="dropdown dropdown-top journal-filter hidden">
+          <summary>
+            <span>Explore Caez Studio</span>
+            <img class="ml-auto shrink-0 motion-safe:transition-[rotate]" src="./assets/chevron.svg" width="12" alt="">
+          </summary>
+          <ul class="dropdown-content menu" aria-label="Footer navigation"></ul>
+        </details>
+        <nav id="footer-links" class="footer-nav flex flex-wrap justify-center gap-x-2 text-base/6 lg:grid lg:grid-cols-4 lg:gap-12 lg:leading-7 xl:gap-[120px]" aria-label="Footer navigation">
+          <div class="max-lg:contents">
+            <h3 class="hidden font-semibold text-ink lg:mb-5 lg:block">Caez Studio</h3>
+            <ul class="max-lg:contents">
+              <li><a class="hover:underline" href="./about.html"><span class="max-lg:hidden">Our </span><span class="max-lg:capitalize">studio</span></a></li>
+              <li><a class="hover:underline" href="./locations.html"><span class="max-lg:hidden">Our </span>Locations</a></li>
+              <li class="max-lg:hidden"><a class="hover:underline" href="./about.html#process">Our approach</a></li>
+              <li class="max-lg:hidden"><a class="hover:underline" href="./index.html#studio-review">Guest stories</a></li>
+              <li><a class="hover:underline" href="./blog.html"><span class="max-lg:hidden">The </span>Blog</a></li>
+            </ul>
+          </div>
+          <div class="max-lg:contents">
+            <h3 class="lg:mb-5 lg:font-semibold lg:text-ink"><a class="hover:underline" href="./hair-services.html">Services</a></h3>
+            <ul class="max-lg:hidden">
+              {% for item in navigation.services | sort(false, false, 'footerOrder') %}
+              <li><a class="hover:underline" href="{{ item.url }}">{{ item.footer }}</a></li>
+              {% endfor %}
+            </ul>
+          </div>
+          <div class="max-lg:contents">
+            <h3 class="hidden font-semibold text-ink lg:mb-5 lg:block">Let’s chat</h3>
+            <ul class="max-lg:contents">
+              <li class="max-lg:hidden"><a class="hover:underline" href="tel:{{ telephone }}">{{ phone }}</a></li>
+              <li class="max-lg:hidden"><a class="wrap-anywhere hover:underline" href="mailto:{{ email }}">{{ email }}</a></li>
+              <li class="max-lg:hidden"><a class="hover:underline" href="https://www.instagram.com/instagram/">Instagram</a></li>
+              <li class="max-lg:hidden"><a class="hover:underline" href="#booking" aria-haspopup="dialog" aria-controls="booking">Book a visit</a></li>
+              <li><a class="hover:underline" href="./contact.html">Contact<span class="max-lg:hidden"> Caez Studio</span></a></li>
+            </ul>
+          </div>
+          <div class="max-lg:hidden">
+            <h3 class="mb-1 font-semibold text-ink max-lg:leading-8 lg:mb-5">Studio Hours</h3>
+            <p>Tue – Fri<br>9am – 8pm</p>
+            <p class="mt-2 lg:mt-3">Sat–Sun<br>11am – 4pm</p>
+            <address class="mt-2 lg:mt-3 not-italic">403 Miracle Mile<br>Chicago, Illinois 80010</address>
+          </div>
+        </nav>
+        <div class="mt-2 flex flex-wrap items-center justify-between gap-x-2 text-[13px]/7 lg:mt-10">
+          <p>© 2026 Caez Studio</p>
+          <a class="inline-flex min-h-12 items-center lg:min-h-9 gap-1.5 whitespace-nowrap hover:underline" href="#top"><img data-icon="up" src="./assets/footer-top.svg" width="13" height="13" alt="">Back to top</a>
+        </div>
+      </div>
+    </footer>
+    {% include "components/booking.html" %}

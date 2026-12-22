@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "What counts as a light trim? | Caez Studio",
+    "description": "An inch looks different on every head of curls. Here’s how to agree on length and shape with your stylist before the first cut."
+  },
+  "chrome": {},
+  "article": {
+    "lines": [
+      "What counts",
+      "as a light trim?"
+    ],
+    "title": "What counts as a light trim?",
+    "date": "2026-11-29",
+    "category": "In the chair",
+    "image": "hero-salon.webp",
+    "position": "50% 39%",
+    "service": "cuts-and-trims",
+    "label": "Explore cuts and trims",
+    "sections": [
+      {
+        "id": "length",
+        "heading": "Show where you want the ends to sit",
+        "paragraphs": [
+          "A client says she wants an inch off. Her stylist holds up a stretched curl and marks an inch with two fingers. They agree on the measurement, but one of them is picturing the curl after it springs back.",
+          "Try pointing to a spot on your shoulder or collarbone instead. Tell us whether you mean when your hair is freshly styled, stretched or a few days into a wash-and-go."
+        ],
+        "toc": "Length"
+      },
+      {
+        "id": "shape",
+        "heading": "Separate length from shape",
+        "paragraphs": [
+          "Sometimes the part you want to change is nowhere near the bottom. If your curls feel heavy around your cheeks or the back falls flat, show your stylist exactly where you notice it.",
+          "Turn your head from side to side in the mirror. Look at the outline near your ears and the way the top layers meet the ends. You might want a change to that outline while keeping the longest pieces right where they are."
+        ],
+        "toc": "Shape and layers"
+      },
+      {
+        "id": "bring",
+        "heading": "Bring your everyday hair into the conversation",
+        "paragraphs": [
+          "A salon finish lasts a few days. You’ll live with the cut through dozens of ordinary mornings, so it helps to show us what those mornings look like.",
+          "Here’s what makes a trim consultation especially useful."
+        ],
+        "list": [
+          "A photo of your hair on a day you liked the shape",
+          "A second photo that shows what you find hard to style",
+          "A clear limit on how much length you’re comfortable losing"
+        ],
+        "toc": "What to bring"
+      },
+      {
+        "id": "mirror",
+        "heading": "Ask for a final mirror check",
+        "paragraphs": [
+          "If you need to tie your hair up for work, try it before you leave. See which pieces slip out around your face and how the shortest layer sits when you take it back down.",
+          "Ask for a look at the back, too. A quick picture from that angle gives you something concrete to bring in next time you say, “Exactly like last time.”"
+        ],
+        "toc": "The mirror check"
+      }
+    ],
+    "author": "brian-caeser",
+    "photo": {
+      "image": "west-loop.jpg",
+      "alt": "A stylist checking the shape of a cut with a round brush."
+    }
+  }
+}

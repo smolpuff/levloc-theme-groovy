@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "How to wrap your silk press | Caez Studio",
+    "description": "A little practice before bed makes mornings easier. Learn how to wrap your hair, keep the ends smooth and take it down the next day."
+  },
+  "chrome": {},
+  "article": {
+    "lines": [
+      "How to wrap",
+      "your silk press"
+    ],
+    "title": "How to wrap your silk press",
+    "date": "2026-12-10",
+    "category": "Hair care",
+    "image": "service-silk.webp",
+    "position": "50% 46%",
+    "service": "silk-presses",
+    "label": "Explore silk presses",
+    "sections": [
+      {
+        "id": "direction",
+        "heading": "Find the easier direction",
+        "paragraphs": [
+          "At the end of a silk press, we like to hand you the brush. It’s easy to follow a wrap in the mirror while someone else is doing it. Getting your own hands to make that turn around the back of your head takes a little practice.",
+          "Start with dry hair and gently work through the ends. Brush the front section across your forehead in the direction it wants to fall. If the roots bunch up on one side, try going the other way."
+        ],
+        "toc": "Which direction?"
+      },
+      {
+        "id": "wrap",
+        "heading": "Work around the head",
+        "paragraphs": [
+          "Keep one palm flat against the hair you’ve already smoothed. With your other hand, guide the next section around the curve of your head, picking up a little more hair with each pass.",
+          "The tricky spot is usually behind the ear. Use a smaller section there and pause to smooth the ends before moving on. If your cut has short layers, a flat clip can hold them while you finish the longer pieces."
+        ],
+        "toc": "The wrap"
+      },
+      {
+        "id": "scarf",
+        "heading": "Tie the scarf without disturbing the ends",
+        "paragraphs": [
+          "Lay the middle of the scarf across the front of your wrap. Bring both ends around to the back and tie them where they feel comfortable. Slide out any clips once the scarf is holding the hair in place.",
+          "Keep these within reach so you can finish without letting go halfway through."
+        ],
+        "list": [
+          "A wide-tooth comb or a soft brush you like using",
+          "A smooth scarf long enough to tie comfortably",
+          "A pair of flat clips to hold the wrap while you tie it"
+        ],
+        "toc": "Tying your scarf"
+      },
+      {
+        "id": "morning",
+        "heading": "Take it down in the morning",
+        "paragraphs": [
+          "Untie the scarf and lift it off gently. Start at the ends and guide the hair back in the opposite direction to the wrap. Let it fall into place before you put your part back in.",
+          "If you loved the bend your stylist put in the ends, ask them to demonstrate how they tucked those pieces under. That last little turn is easier to learn when you can feel it for yourself."
+        ],
+        "toc": "The next morning"
+      }
+    ],
+    "author": "simone-reed",
+    "photo": {
+      "image": "featured-occasions.jpg",
+      "alt": "A stylist and client looking in the mirror at the salon."
+    }
+  }
+}

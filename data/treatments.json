@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Hair treatments | Caez Studio",
+    "description": "If wash day has started to feel different, tell us what’s changed. We’ll look at how your hair feels from roots to ends and help you choose a treatment."
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "service": {
+    "layout": "two-column",
+    "title": "Hair",
+    "accent": "treatments",
+    "image": "featured-hair.jpg",
+    "alt": "",
+    "description": "If wash day has started to feel different, tell us what’s changed. We’ll look at how your hair feels from roots to ends and help you choose a treatment.",
+    "price": "Price by consultation",
+    "booking": "Ask about treatments",
+    "href": "./index.html?preview=booking",
+    "heading": "What does your hair need?",
+    "included": "Walk us through your last wash day, from the products you used to how your hair felt once it dried.",
+    "items": [
+      {
+        "name": "A closer look",
+        "description": "We’ll check where your hair tangles or feels dry and ask about recent colour, heat styling and protective styles."
+      },
+      {
+        "name": "In the studio and at home",
+        "description": "We’ll talk you through the treatment we recommend and show you how to fit the next steps into your usual wash routine."
+      }
+    ],
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "email": "book@yoursalon.hair",
+      "contact": "Ask a stylist"
+    },
+    "questions": [
+      {
+        "question": "Do I need to choose a treatment first?",
+        "answer": "No. Tell us what you’ve noticed about your hair and we’ll go over the options with you."
+      },
+      {
+        "question": "Can I combine a treatment with a style?",
+        "answer": "Let us know which style you have in mind when you book. We’ll confirm what fits in the same visit."
+      },
+      {
+        "question": "Should I bring my products?",
+        "answer": "A photo of the labels on your shampoo, conditioner and styling products is enough."
+      }
+    ]
+  }
+}

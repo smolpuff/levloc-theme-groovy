@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Starter locs | Caez Studio",
+    "description": "The size of your parts and the way they fall will shape how you wear your locs for years. We’ll map them out together before we start."
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "service": {
+    "layout": "steps",
+    "title": "Starter",
+    "accent": "locs",
+    "image": "featured-locs.webp",
+    "alt": "",
+    "description": "The size of your parts and the way they fall will shape how you wear your locs for years. We’ll map them out together before we start.",
+    "price": "Starting at $399",
+    "booking": "Book starter locs",
+    "href": "./index.html?preview=booking",
+    "heading": "Starting your locs",
+    "included": "Wear a middle part every day? Like to pull your hair up? Tell us how you wear it most often so we can plan your parts around it.",
+    "items": [
+      {
+        "name": "Choose your size",
+        "description": "We’ll show you a few part sizes on your own hair so you can see how much hair will go into each loc."
+      },
+      {
+        "name": "Start the first row",
+        "description": "We’ll talk through coils and two-strand twists, then check the first row with you before finishing the rest."
+      },
+      {
+        "name": "Plan your first retwist",
+        "description": "We’ll show you how to cover your locs at night and talk through washing and maintenance before your next visit."
+      }
+    ],
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "email": "book@yoursalon.hair",
+      "contact": "Ask a stylist"
+    },
+    "questions": [
+      {
+        "question": "Can I bring a reference photo?",
+        "answer": "Yes. A close-up of the roots helps us see the parting you like. A second photo of the full style gives us a sense of the shape."
+      },
+      {
+        "question": "Will my locs look like the photo right away?",
+        "answer": "Starter locs often look slimmer at first. Expect their shape and fullness to change as they settle."
+      },
+      {
+        "question": "What if I already have locs?",
+        "answer": "Ask for maintenance when you get in touch. Tell us when you last had a retwist and whether you’d like styling as well."
+      }
+    ]
+  }
+}

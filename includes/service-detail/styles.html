@@ -1,0 +1,29 @@
+<section id="details" tabindex="-1"
+  class="mt-section flex scroll-mt-24 flex-col justify-center overflow-hidden studio-panel">
+  {% set stacked = service.layout == "side-stack" %}
+  {% set steps = service.layout == "steps" %}
+  <div class="{% if stacked %}grid items-center gap-block lg:grid-cols-[40%_1fr] lg:gap-column{% endif %}">
+    <div class="grid gap-copy {% if not stacked %}lg:grid-cols-2 lg:items-center lg:gap-column{% endif %}">
+      <h2 data-reveal="left" class="max-w-[14ch] type-section">{{ service.heading }}</h2>
+      <p data-reveal="right" class="lg:[--reveal-delay:100ms] max-w-[54ch] type-support">{{ service.included }}</p>
+    </div>
+    {% if service.items and service.items.length %}
+    <ol class="grid gap-block {% if not stacked %}mt-block lg:gap-column {% if service.layout == 'two-column' %}md:grid-cols-2{% else %}md:grid-cols-3{% endif %}{% endif %}">
+      {% for option in service.items %}
+      <li data-reveal class="md:[&:nth-child(2)]:[--reveal-delay:100ms] md:[&:nth-child(3)]:[--reveal-delay:200ms] {% if stacked %}grid gap-2 sm:grid-cols-[36%_1fr] sm:gap-5{% else %}flex flex-col items-start{% endif %}">
+        {% if steps %}
+        <div class="mb-5 flex w-full items-center gap-6" aria-hidden="true">
+          <span class="grid size-14 shrink-0 place-items-center rounded-full border border-current font-serif text-2xl">{{ loop.index }}</span>
+          <span class="h-px flex-1 bg-current/35"></span>
+        </div>
+        {% elif option.pattern %}
+          {% include "service-detail/strand.html" %}
+        {% endif %}
+        <h3 class="type-item {% if stacked %}italic{% endif %} {% if option.pattern %}mt-5{% endif %}">{{ option.name }}</h3>
+        <p class="{% if stacked %}type-support{% else %}type-body mt-3 max-w-[48ch] flex-1{% endif %}">{{ option.description }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </div>
+</section>

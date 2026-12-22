@@ -1,0 +1,18 @@
+{% set team = page.professionals %}
+<section id="professionals" aria-labelledby="team-title" class="site-wrap mt-section scroll-mt-24">
+  <h2 id="team-title" data-reveal class="type-section">{{ team.title }}</h2>
+  <div class="mt-copy grid gap-x-6 gap-y-8 sm:mt-block sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+    {% for member in team.members %}
+    <article data-reveal class="sm:even:[--reveal-delay:100ms]">
+      <img class="aspect-[2/1] w-full rounded-[20px] sm:aspect-[3/2] bg-sand object-cover object-[center_35%]" src="./assets/{{ member.work }}" alt="Work by {{ member.name }}" loading="lazy">
+      <div class="relative flex items-start gap-2 pl-2 xl:gap-3 xl:pl-3">
+        <div class="-mt-6 size-16 shrink-0 overflow-hidden rounded-full border-4 border-cream bg-cream xl:-mt-7 xl:size-[72px]">
+          <img class="size-full object-cover {{ member.crop }}" src="./assets/{{ member.portrait }}" alt="">
+        </div>
+        <h3 class="mt-2 font-serif text-xl/6 font-normal xl:text-[22px]/7">{{ member.name }}</h3>
+      </div>
+      <p class="mt-2 type-body">{{ member.bio }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

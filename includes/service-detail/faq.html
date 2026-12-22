@@ -1,0 +1,24 @@
+{% set content = page.contact or page.service %}
+<section id="questions" class="scroll-mt-24 mt-section split-layout items-start">
+  <div data-reveal="left">
+    <p class="mb-3 text-xs font-semibold text-clay">Frequently asked questions</p>
+    <h2 class="type-section">{{ content.faq.title }} <em>{{ content.faq.accent }}</em></h2>
+    <a class="mt-4 inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-clay" href="{% if not page.contact %}./contact.html{% endif %}#contactForm">{{ content.faq.contact }} <span data-icon="up-right" aria-hidden="true">↗</span></a>
+  </div>
+  <div class="grid min-w-0 gap-3">
+    {% for item in content.questions %}
+    <details class="group/q" {% if loop.first %}open{% endif %}>
+      <summary data-reveal="fade" class="flex w-fit cursor-pointer list-none items-center gap-5 rounded-[24px] rounded-bl-md bg-[#e0e7ed] py-3 pr-4 pl-5 text-lg/6 text-ink motion-safe:transition-colors motion-safe:duration-250 hover:bg-[#d1dce6] group-open/q:bg-ink! group-open/q:text-cream [&::-webkit-details-marker]:hidden">
+        {{ item.question }}
+        <svg class="size-7 shrink-0 group-open/q:rotate-45 motion-safe:transition-transform motion-safe:duration-250" viewBox="0 0 28 28" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="14" cy="14" r="13.5" stroke-opacity=".45"/>
+          <path d="M9 14h10M14 9v10" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <div class="overflow-hidden">
+        <p class="mt-2 mb-3 ml-auto max-w-[88%] rounded-[24px] rounded-br-md bg-sand px-5 py-4 text-base/6 text-[#15272e]">{{ item.answer }}</p>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>

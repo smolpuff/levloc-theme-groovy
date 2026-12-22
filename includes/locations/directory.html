@@ -1,0 +1,33 @@
+<section class="mt-section" aria-label="{{ directory.resultsLabel }}">
+  <div data-reveal="fade" class="mb-copy flex flex-wrap items-center justify-between gap-2">
+    <h2 id="locationCount" class="type-small" aria-live="polite">{{ locations.length }} studios</h2>
+    <a class="text-sm underline underline-offset-4 hover:text-clay" href="{{ directory.helpHref }}">{{ directory.helpLabel }}</a>
+  </div>
+  <div id="locationResults" class="grid gap-column md:grid-cols-2">
+    {% for studio in locations %}
+    <article data-reveal class="md:even:[--reveal-delay:100ms] min-w-0 flex-col not-[hidden]:flex" data-location-card="{{ studio.id }}" data-latitude="{{ studio.latitude }}" data-longitude="{{ studio.longitude }}"
+      data-location-search="{{ studio.name }} {{ studio.id }} {{ studio.id | replace('-', '') }} {{ studio.city }} {{ studio.state }} {{ studio.stateName }} {{ studio.address }}">
+      <a href="{{ studio.url }}" class="group/studio relative block aspect-[1.45] overflow-hidden rounded-panel rounded-bl-none bg-sand">
+        <img class="size-full object-cover motion-safe:transition-transform motion-safe:duration-700 group-hover/studio:scale-105 group-focus-visible/studio:scale-105" src="./assets/{{ studio.image }}" alt="{{ studio.imageAlt }}">
+        <h3 data-studio-name class="shadow-[-2px_2px_var(--color-cream)] absolute bottom-0 left-0 rounded-tr-[28px] bg-cream pt-3 pr-5 type-section">{{ studio.name }}</h3>
+      </a>
+      <div class="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1">
+        <address class="not-italic">{{ studio.address }} <span data-location-distance hidden class="ml-2 text-clay"></span></address>
+        <a class="hover:underline" href="tel:{{ studio.telephone }}">{{ studio.phone }}</a>
+      </div>
+      <p class="mt-4 max-w-[54ch] flex-1 type-support text-[#15272e]">{{ studio.description }}</p>
+      <p class="mt-4 text-base/6">{{ studio.hours[0].days }} {{ studio.hours[0].time }} · {{ studio.hours[1].days }} {{ studio.hours[1].time }}</p>
+      <div class="mt-copy flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a class="btn studio-btn" href="#booking" aria-haspopup="dialog" aria-controls="booking" data-booking-studio="{{ studio.id }}">{{ studio.intro.bookLabel }}</a>
+        <a class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-clay" href="{{ studio.url }}">{{ directory.detailsLabel }} <span data-icon="right" aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <div id="locationEmpty" class="py-12 text-center" hidden>
+    <h3 class="type-subhead">{{ directory.emptyTitle }}</h3>
+    <p class="mt-4">{{ directory.emptyCopy }}</p>
+    <button id="clearLocationSearch" class="btn studio-btn mt-copy">{{ directory.clearLabel }}</button>
+  </div>
+  <p class="mt-8 text-sm text-ink/70">{{ directory.disclaimer }}</p>
+</section>

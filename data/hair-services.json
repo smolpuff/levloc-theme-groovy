@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Hair services | Caez Studio",
+    "description": "Explore locs, protective styles, silk presses, cuts, colour and treatments at Caez Studio."
+  },
+  "chrome": {},
+  "service": {
+    "title": "Hair",
+    "accent": "services",
+    "description": "Looking for a new shape, a fresh set of braids or a little help with your routine? Explore our services and see what to expect in the chair.",
+    "image": "featured-hair.jpg",
+    "alt": "",
+    "booking": "Book an appointment",
+    "href": "./index.html?preview=booking"
+  },
+  "catalog": "services"
+}

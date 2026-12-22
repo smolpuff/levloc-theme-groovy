@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "West Loop Studio | Caez Studio",
+    "description": "Visit the Caez Studio West Loop example location. View its map, opening hours, and direct studio contact details."
+  },
+  "chrome": {
+    "phone": "(312) 555-0162",
+    "mobilePhone": "(312) 555-0162",
+    "telephone": "+13125550162",
+    "email": "westloop@sundaystudio.example",
+    "locationUrl": "location-west-loop.html",
+    "locationLabel": "West Loop, Chicago",
+    "neighborhood": "West Loop, Chicago",
+    "hoursTitle": "West Loop hours",
+    "hours": [
+      {
+        "days": "Tuesday–Friday",
+        "time": "11am–8pm"
+      },
+      {
+        "days": "Saturday",
+        "time": "10am–6pm"
+      },
+      {
+        "days": "Sunday–Monday",
+        "time": "Rest & recharge"
+      }
+    ],
+    "hoursSummary": "Tuesday–Friday 11am–8pm · Saturday 10am–6pm · Sunday–Monday Rest & recharge",
+    "isStudio": true,
+    "studio": "The Studio"
+  },
+  "location": {
+    "id": "west-loop",
+    "name": "West Loop",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60607",
+    "latitude": 41.8825,
+    "longitude": -87.6478,
+    "description": "A little breathing room in a busy part of town. Later weekday appointments, personal color, and a good finish before your evening plans.",
+    "address": "900 W Washington Blvd, Chicago, IL 60607",
+    "image": "west-loop.jpg",
+    "heroPosition": "50% 28%",
+    "imageAlt": "Sample salon interior for Caez Studio West Loop",
+    "phone": "(312) 555-0162",
+    "telephone": "+13125550162",
+    "email": "westloop@sundaystudio.example",
+    "bookingName": "West Loop",
+    "intro": {
+      "brand": "Caez Studio",
+      "bookLabel": "Book West Loop",
+      "contactLabel": "Contact this studio"
+    },
+    "visit": {
+      "heading": "Hours & directions",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=900%20W%20Washington%20Blvd%2C%20Chicago%2C%20IL%2060607",
+      "directionsLabel": "Open directions",
+      "mapUrl": "https://www.openstreetmap.org/export/embed.html?bbox=-87.6658%2C41.8705%2C-87.6298%2C41.8945&layer=mapnik&marker=41.8825%2C-87.6478",
+      "mapTitle": "Map of the West Loop neighborhood in Chicago",
+      "mapCaption": "Sample studio address · Map shows the approximate neighborhood center.",
+      "hours": [
+        {
+          "day": "Monday",
+          "time": "Closed"
+        },
+        {
+          "day": "Tuesday",
+          "time": "11am–8pm"
+        },
+        {
+          "day": "Wednesday",
+          "time": "11am–8pm"
+        },
+        {
+          "day": "Thursday",
+          "time": "11am–8pm"
+        },
+        {
+          "day": "Friday",
+          "time": "11am–8pm"
+        },
+        {
+          "day": "Saturday",
+          "time": "10am–6pm"
+        },
+        {
+          "day": "Sunday",
+          "time": "Closed"
+        }
+      ],
+      "hoursNote": "Chicago local time. Contact the studio to confirm holiday hours."
+    },
+    "contact": {
+      "heading": [
+        "Straight to",
+        "the West Loop team."
+      ],
+      "description": "For an existing appointment, a service question, or a little help before you arrive, contact this studio directly.",
+      "writeLabel": "Write to West Loop",
+      "callLabel": "Call this studio",
+      "emailLabel": "Email this studio",
+      "note": "Need to change an appointment soon? Calling the studio is the best place to start."
+    },
+    "before": {
+      "heading": [
+        "Before you",
+        "head over."
+      ],
+      "paragraphs": [
+        "Bring your references, your questions, or just yourself. If you’re not sure what to book, start with a consultation and we’ll talk through the options.",
+        "Questions about step-free access, arrival, or parking? Ask the West Loop team before your visit so we can help you plan."
+      ],
+      "links": [
+        {
+          "label": "Explore services",
+          "href": "./index.html#pre-services"
+        },
+        {
+          "label": "Meet our artists",
+          "href": "./about.html#professionals"
+        }
+      ]
+    },
+    "stateName": "Illinois",
+    "map": "west-loop-map.svg",
+    "booking": "./contact.html?studio=west-loop&topic=appointment#contactForm"
+  },
+  "cta": {
+    "heading": "Your next visit in West Loop.",
+    "button": "Book this studio",
+    "href": "./contact.html?studio=west-loop&topic=appointment#contactForm",
+    "image": "west-loop.jpg"
+  }
+}

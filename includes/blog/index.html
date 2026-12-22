@@ -1,0 +1,37 @@
+<div class="site-wrap">
+  <h1 data-reveal="left" class="type-display">The Studio <em>Journal</em></h1>
+  <div data-reveal="fade" class="relative z-3 mt-block grid items-center gap-3 sm:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:grid-cols-[minmax(0,30rem)_minmax(0,18rem)_1fr]" role="search" aria-label="Find journal articles">
+    <label class="flex items-center gap-3 rounded-2xl bg-sand px-5 focus-within:ring-2 focus-within:ring-clay">
+      {{ icon('search') }}<input type="search" aria-label="Search articles" placeholder="Search articles" class="h-14 min-w-0 flex-1 bg-transparent outline-none placeholder:text-ink/70">
+    </label>
+    <details class="dropdown journal-filter" data-category-filter>
+      <summary>
+        {{ icon('filter') }}
+        <span class="sr-only">Category</span>
+        <span class="truncate" data-category-label>All categories</span>
+        <img class="ml-auto shrink-0 motion-safe:transition-[rotate]" src="./assets/chevron.svg" width="12" alt="">
+      </summary>
+      <ul class="dropdown-content menu" aria-label="Article categories">
+        {% for category in [''].concat(categories | sort) %}
+        <li>
+          <button type="button" value="{{ category }}" aria-pressed="{{ 'false' if category else 'true' }}">
+            <span>{{ category or 'All categories' }}</span>
+            <svg aria-hidden="true" class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
+          </button>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    <div class="flex items-center gap-4 text-sm sm:col-span-2 lg:col-span-1 lg:justify-end">
+      <span role="status" data-count></span>
+      <button data-clear hidden type="button" class="min-h-11 cursor-pointer underline underline-offset-4 hover:text-clay">Clear filters</button>
+    </div>
+  </div>
+  <div id="stories" class="story-grid md:grid-cols-2 lg:grid-cols-3">
+    {% for post in posts %}{% include "blog/story.html" %}{% endfor %}
+  </div>
+  <div hidden data-empty class="py-16 text-center">
+    <h2 class="type-subhead">No stories found</h2>
+    <button type="button" class="mt-4 cursor-pointer underline underline-offset-4">Clear search and filters</button>
+  </div>
+</div>

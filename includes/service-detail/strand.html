@@ -1,0 +1,26 @@
+<svg class="h-14 w-full" viewBox="0 0 320 56" preserveAspectRatio="xMinYMid meet" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true">
+  <defs>
+    <pattern id="{{ option.pattern }}" width="64" height="56" patternUnits="userSpaceOnUse">
+      {% if option.pattern == "twist" %}
+      <path d="M-32 28 Q-16 0 0 28 T32 28 T64 28 T96 28 M-32 28 Q-16 56 0 28 T32 28 T64 28 T96 28" stroke-width="11"/>
+      <path d="M-32 28 Q-16 0 0 28 T32 28 T64 28 T96 28 M-32 28 Q-16 56 0 28 T32 28 T64 28 T96 28" stroke="var(--color-sand)" stroke-width="8"/>
+      {% for x in [0,32,64] %}
+      <path d="M{{ x-7 }} 18 q7 9 14 20" stroke-width="11"/>
+      <path d="M{{ x-8 }} 17 q8 10 16 22" stroke="var(--color-sand)" stroke-width="8"/>
+      {% endfor %}
+      {% else %}
+      {% for x in [0,32,64] %}
+      <g transform="translate({{ x }},28)" stroke-width="1.6">
+        {% if option.pattern == "cornrow" %}
+        <path d="M-18 -23 Q-9 -11 10 -8 M-18 23 Q-9 11 10 8 M-8 -23 Q0 -14 14 -12 M-8 23 Q0 14 14 12"/>
+        <path d="M-16 0 Q-5 -15 9 0 T34 0 M-16 0 Q-5 15 9 0 T34 0"/>
+        {% else %}
+        <path d="M-18 -15 C-5 -26 8 -16 16 0 C8 16 -5 26 -18 15 M-16 -8 Q-6 -14 4 0 Q-6 14 -16 8 M-16 0 H-10"/>
+        {% endif %}
+      </g>
+      {% endfor %}
+      {% endif %}
+    </pattern>
+  </defs>
+  <rect stroke="none" width="320" height="56" fill="url(#{{ option.pattern }})"/>
+</svg>

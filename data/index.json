@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Caez Studio"
+  },
+  "chrome": {
+    "studio": "The Studio",
+    "services": [
+      {
+        "slug": "starter-locs",
+        "label": "Locs & maintenance",
+        "footer": "Starter locs",
+        "preview": "locs",
+        "footerOrder": 2
+      },
+      {
+        "slug": "protective-styles",
+        "label": "Protective styles",
+        "footer": "Protective styles",
+        "preview": "protective-styles",
+        "footerOrder": 3
+      },
+      {
+        "slug": "silk-presses",
+        "label": "Silk presses",
+        "footer": "Silk presses",
+        "preview": "silk-presses",
+        "footerOrder": 4
+      },
+      {
+        "slug": "cuts-and-trims",
+        "label": "Cuts & trims",
+        "footer": "Cut & Style",
+        "preview": "cuts",
+        "footerOrder": 1
+      },
+      {
+        "slug": "colour",
+        "label": "Colour",
+        "footer": "Colour",
+        "preview": "colour",
+        "footerOrder": 5
+      },
+      {
+        "slug": "treatments",
+        "label": "Treatments",
+        "footer": "Treatments",
+        "preview": "treatments",
+        "footerOrder": 6
+      }
+    ],
+    "email": "book@yoursalon.hair",
+    "phone": "+1 (847) 514-9846",
+    "telephone": "+18475149846",
+    "occasions": [
+      {
+        "slug": "weddings",
+        "label": "Weddings",
+        "image": "featured-occasions.jpg"
+      },
+      {
+        "slug": "formal-events",
+        "label": "Formal events",
+        "image": "service-silk.webp"
+      },
+      {
+        "slug": "graduations",
+        "label": "Graduations",
+        "image": "hero-salon.webp"
+      },
+      {
+        "slug": "photoshoots",
+        "label": "Photoshoots",
+        "image": "testimonial-portrait.webp"
+      },
+      {
+        "slug": "celebrations",
+        "label": "Celebrations",
+        "image": "service-protective.webp"
+      },
+      {
+        "slug": "group-bookings",
+        "label": "Group bookings",
+        "image": "footer-salon.webp"
+      }
+    ]
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "reviews": [
+    {
+      "photo": "testimonial-service.webp",
+      "position": "",
+      "quote": "“They genuinely understand my hair, listen to what I want, and take the time to get it right. Every appointment is like a mini spa day!”",
+      "name": "Brian C.",
+      "service": "Head Polishing"
+    },
+    {
+      "photo": "featured-locs.webp",
+      "position": "50% 50%",
+      "quote": "“My starter locs felt like me right away, and I left knowing how to care for them at home.”",
+      "name": "Sample guest",
+      "service": "Starter locs"
+    },
+    {
+      "photo": "service-protective.webp",
+      "position": "68% 45%",
+      "quote": "“We talked through the style together. The finished braids felt light and were easy to wear every day.”",
+      "name": "Sample guest",
+      "service": "Protective styles"
+    },
+    {
+      "photo": "service-silk.webp",
+      "position": "50% 70%",
+      "quote": "“I loved how much movement my hair still had. It felt smooth and still looked like me.”",
+      "name": "Sample guest",
+      "service": "Silk press"
+    }
+  ]
+}

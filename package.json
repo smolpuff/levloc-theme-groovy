@@ -1,0 +1,20 @@
+{
+  "name": "caez-header-preview",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i ./src/header.css -o ./assets/header.css --minify",
+    "css:watch": "tailwindcss -i ./src/header.css -o ./assets/header.css --watch=always --poll",
+    "build": "npm run css && node scripts/build.mjs",
+    "dev": "npm run css && concurrently --kill-others \"npm:css:watch\" \"vite\"",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "5.2.8",
+    "@tailwindcss/cli": "4.3.5",
+    "concurrently": "^10.0.7",
+    "daisyui": "5.8.2",
+    "nunjucks": "^3.2.4",
+    "tailwindcss": "4.3.5",
+    "vite": "^8.3.8"
+  }
+}

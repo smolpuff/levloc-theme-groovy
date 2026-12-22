@@ -1,0 +1,28 @@
+      <section data-reveal class="relative isolate overflow-hidden rounded-[24px] bg-ink px-6 text-cream sm:rounded-[32px] py-6 sm:p-8 lg:px-[62px] lg:pt-[76px] lg:pb-[52px]" aria-labelledby="footer-cta-title">
+        <img class="absolute inset-0 -z-2 size-full object-cover object-[center_10%]" src="./assets/footer-salon.webp" width="2164" height="727" alt="">
+        <div class="pointer-events-none absolute inset-0 -z-1 bg-[linear-gradient(75deg,rgba(5,31,67,0.69),rgba(12,20,28,0.87))]" aria-hidden="true"></div>
+        <div class="flex flex-wrap items-center justify-between gap-6">
+          <h2 id="footer-cta-title" class="min-w-0 font-serif font-normal text-balance lg:flex-1 text-[clamp(2.2rem,9.8vw,2.7rem)]/[1.02] sm:text-[clamp(2.75rem,4.5vw,4rem)]">{% if footerCta.heading %}{{ footerCta.heading }}{% else %}Let’s create your<br class="hidden sm:block"> <em>next</em> look{% endif %}</h2>
+          <a href="#booking" aria-haspopup="dialog" aria-controls="booking" data-footer-booking class="btn w-full h-[49px] gap-3 rounded-[14px] border-0 bg-cream px-6 text-base font-normal! text-ink shadow-none hover:bg-sand lg:w-[224px]">{{ footerCta.button }} <img data-icon="right" src="./assets/feature-arrow-next.svg" width="21" height="12" alt=""></a>
+        </div>
+        
+        <div class="mt-8 hidden lg:grid gap-6 border-t border-cream/50 pt-6 sm:grid-cols-3 sm:gap-7 lg:mt-10 lg:pt-8">
+          <div>
+            <h3 class="mb-2 flex items-center gap-2.5 text-sm font-normal"><img src="./assets/footer-pin.svg" width="15" height="21" alt="">Visit Us</h3>
+            <address class="text-base/7 not-italic lg:text-xl/[30px]">
+              <a class="hover:underline" href="./locations.html">403 Miracle Mile<br>Chicago, Illinois 80010</a>
+            </address>
+          </div>
+          <div>
+            <h3 class="mb-2 flex items-center gap-2.5 text-sm font-normal"><img src="./assets/footer-clock.svg" width="20" height="20" alt="">Hours</h3>
+            <p class="text-base/7 lg:text-xl/[30px]">
+              Tue – Fri · 9am – 8pm<br>Sat – Sun · 9am – 6pm
+            </p>
+          </div>
+          <div>
+            <h3 class="mb-2 flex items-center gap-2.5 text-sm font-normal"><img src="./assets/footer-contact.svg" width="21" height="21" alt="">Say hi!</h3>
+            <p class="break-words text-base/7 lg:text-xl/[30px]"><a class="hover:underline" href="mailto:{{ email }}">{{ email }}</a><br><a class="hover:underline" href="https://www.instagram.com/instagram/">@instagram</a></p>
+          </div>
+        </div>
+        
+      </section>

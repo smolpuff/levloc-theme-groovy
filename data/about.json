@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "The Studio | Caez Studio"
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "title": "The Studio",
+  "summary": "Caez is a Chicago salon for natural hair. Come see us for locs, protective styles, silk presses, cuts and color.",
+  "intro": [
+    "Caez is a Chicago hair studio for people who want to care for their natural hair and have room to change how they wear it. We work with locs, protective styles, silk presses, cuts and color.",
+    "Tell us what you love about your hair and what you’d like to change. The way you wear it outside the salon matters just as much as the finished look in the mirror."
+  ],
+  "professionals": {
+    "title": "Our Professionals",
+    "members": [
+      {
+        "name": "Brian Caeser",
+        "bio": "Brian cuts curls and coils with the grow-out in mind. Bring a photo of your hair on a good day and tell him what made it work.",
+        "portrait": "testimonial-avatar.webp",
+        "crop": "",
+        "work": "testimonial-service.webp"
+      },
+      {
+        "name": "Nia Brooks",
+        "bio": "Nia maps out your parting before she starts your locs. She’ll talk through how size and placement affect the way they fall.",
+        "portrait": "hero-salon.webp",
+        "crop": "scale-[3.5] origin-[61%_22%]",
+        "work": "featured-locs.webp"
+      },
+      {
+        "name": "Jordan Ellis",
+        "bio": "Jordan braids with a light touch around the hairline. He’ll help you pick a length you can comfortably wear up or down.",
+        "portrait": "testimonial-portrait.webp",
+        "crop": "",
+        "work": "service-protective.webp"
+      },
+      {
+        "name": "Simone Reed",
+        "bio": "Simone loves a silk press with a little swing at the ends. Before you leave, she’ll show you how to wrap it for the night.",
+        "portrait": "featured-occasions.jpg",
+        "crop": "scale-[4] origin-[57%_60%]",
+        "work": "service-silk.webp"
+      }
+    ]
+  },
+  "process": {
+    "title": "Our Process",
+    "description": "Not sure how to describe what you want? No problem! Bring a photo if you have one. Show us the length, shape or color you’re after.",
+    "steps": [
+      {
+        "title": "Talk it through",
+        "body": "Share what you like about your hair and what you’d change."
+      },
+      {
+        "title": "Choose the look together",
+        "body": "We’ll talk through what suits your texture and how much upkeep you want."
+      },
+      {
+        "title": "Take the routine home",
+        "body": "We’ll show you how to style and care for it between visits."
+      }
+    ],
+    "closing": "Your first visit?"
+  }
+}

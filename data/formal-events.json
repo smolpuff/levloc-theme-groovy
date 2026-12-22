@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Formal event styling | Caez Studio",
+    "description": "A low bun to show off your earrings, a sculpted ponytail or soft waves for a night out. We’ll shape the finish around your outfit and your hair."
+  },
+  "chrome": {},
+  "service": {
+    "layout": "side-stack",
+    "accent": "events",
+    "image": "service-silk.webp",
+    "alt": "Stylist smoothing hair with a comb",
+    "description": "A low bun to show off your earrings, a sculpted ponytail or soft waves for a night out. We’ll shape the finish around your outfit and your hair.",
+    "booking": "Book event styling",
+    "price": "Price by consultation",
+    "heading": "Up, down or halfway",
+    "included": "Start with the part of your outfit you want people to notice. A high collar, an open back or a favourite pair of earrings can change where we place the hair.",
+    "items": [
+      {
+        "name": "Pinned up",
+        "description": "A smooth knot at the nape or a high, textured bun keeps the neckline clear."
+      },
+      {
+        "name": "Half up",
+        "description": "Pin the front away from your eyes and let the rest fall naturally around your shoulders."
+      },
+      {
+        "name": "Worn loose",
+        "description": "Choose a polished press or a little extra definition through your curls, with a part that frames your face."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Do I need a reference photo?",
+        "answer": "Only if you have one. A picture of your outfit is a good starting point, too."
+      },
+      {
+        "question": "Can I bring my own hairpiece?",
+        "answer": "Bring it along and let us know in advance how it fastens so we can plan the placement."
+      },
+      {
+        "question": "Should I wash my hair first?",
+        "answer": "Tell us how you plan to wear it. Your stylist can confirm the best preparation for that finish."
+      }
+    ],
+    "title": "Formal",
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "contact": "Ask a stylist"
+    }
+  }
+}

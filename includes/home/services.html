@@ -1,0 +1,71 @@
+      <section id="pre-services" class="mt-section scroll-mt-24" aria-labelledby="pre-services-title">
+        <div data-services-runway>
+          <div data-services-stage class="relative">
+            <div data-services-intro class="site-wrap grid items-center gap-copy lg:grid-cols-[40.34%_18.38%_minmax(0,1fr)] lg:gap-0">
+              <div data-services-placeholder class="aspect-[555/336] overflow-hidden rounded-[14px]" aria-hidden="true">
+                <img class="size-full object-cover" src="./assets/featured-locs.webp" width="928" height="1160" alt="">
+              </div>
+              <div class="order-last flex items-center justify-center gap-3 lg:order-none lg:h-[308px] lg:flex-col">
+                <span class="hidden w-px flex-1 bg-ink/30 lg:block" aria-hidden="true"></span>
+                <a id="services-jump" class="btn btn-circle size-[60px] border border-ink/55 bg-cream text-ink shadow-none hover:bg-sand sm:size-[68px]" href="#featured-services" aria-label="Jump to featured services">
+                  <img src="./assets/services-down.svg" width="16" height="21" alt="">
+                </a>
+                <span class="hidden h-16 w-px bg-ink/30 lg:block" aria-hidden="true"></span>
+              </div>
+              <div class="max-w-[494px]">
+                <h2 id="pre-services-title" class="mb-copy type-section text-balance">A fresh look.<br>A whole new feeling.</h2>
+                <p class="max-w-[48ch] type-support">See our signature services in action — from starter locs to protective styles and silk presses.</p>
+              </div>
+            </div>
+
+            {% set locsDescription = "We’ll try a few part sizes on your hair so you can see how thick each loc will be. Once you’ve picked coils or two-strand twists, we’ll check the first row together." %}
+            <section id="featured-services" class="relative mx-4 mt-10 flex min-h-[600px] scroll-mt-24 flex-col overflow-hidden rounded-[24px] bg-ink text-paper sm:mx-[max(2rem,calc((100%-1376px)/2))] sm:min-h-[660px] lg:rounded-[32px]" aria-label="Featured services" aria-roledescription="carousel">
+              <img data-feature-image class="absolute inset-0 size-full object-cover" src="./assets/featured-locs.webp" width="928" height="1160" alt="">
+              <div data-feature-overlay class="pointer-events-none absolute inset-0 bg-linear-to-t from-[#0c141c] via-[#0c141c]/70 to-[#0c141c]/30" aria-hidden="true"></div>
+              <div data-feature-content class="relative z-1 mx-auto flex w-full max-w-[1280px] flex-1 flex-col justify-between gap-8 p-5 font-switzer sm:p-8 lg:p-10">
+                <div class="relative z-1 flex items-center justify-between gap-4">
+                  <div class="flex items-center gap-3 text-sm font-medium text-white tabular-nums sm:gap-4 lg:text-lg/8">
+                    <span data-feature-count>01 / 04</span>
+                    <span class="hidden h-0.5 w-36 bg-cream/40 sm:block xl:w-[302px]" aria-hidden="true"><span data-feature-progress class="block h-full w-1/4 bg-cream motion-safe:transition-[width]"></span></span>
+                  </div>
+                  {% include "components/carousel-arrows.html" %}
+                </div>
+                <div class="relative z-1 mt-auto max-w-[37rem] lg:my-auto lg:w-[43%] lg:self-end">
+                  <div data-feature-copy class="max-w-[461px]" aria-live="polite" aria-atomic="true">
+                    <span class="inline-flex min-h-7 items-center rounded-full bg-white px-5 text-[14px]/[18px] font-semibold text-ink uppercase">Featured service</span>
+                    <h2 class="mt-4 type-section whitespace-pre-line text-cream"><a data-feature-title href="./starter-locs.html" class="hover:underline underline-offset-4">Starter locs</a></h2>
+                    <p data-feature-description class="mt-copy type-support text-[#fffdf7]">{{ locsDescription }}</p>
+                    <div class="mt-block flex flex-wrap items-center gap-x-8 gap-y-3">
+                      <a class="btn studio-btn studio-btn-photo xl:w-[237px]" href="#booking" aria-haspopup="dialog" aria-controls="booking">Book an appointment <span data-icon="right" aria-hidden="true">→</span></a>
+                      <span data-feature-price class="font-serif text-2xl/[27px] font-normal whitespace-nowrap text-cream">Starting at $399</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="relative z-1 flex w-full gap-2 sm:gap-4 lg:max-w-[1157px] lg:gap-9" aria-label="Choose a featured service">
+                  <button class="relative min-w-0 flex-1 cursor-pointer overflow-hidden rounded-[16px] border-2 border-cream/40 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream sm:border-[3px]" type="button" data-feature-select aria-label="Starter locs" data-title="Starter locs" data-booking-service="starter-locs" data-page="{{ serviceUrls['starter-locs'] }}" data-photo="./assets/featured-locs.webp" data-description="{{ locsDescription }}" data-price="Starting at $399" aria-pressed="true">
+                    <img class="aspect-[260/116] w-full object-cover" src="./assets/featured-hair.jpg" alt="">
+                  </button>
+                  <button class="relative min-w-0 flex-1 cursor-pointer overflow-hidden rounded-[16px] border-2 border-cream/40 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream sm:border-[3px]" type="button" data-feature-select aria-label="Protective styles" data-title="Protective styles" data-booking-service="protective-styles" data-page="{{ serviceUrls['protective-styles'] }}" data-price="Starting at $150" data-description="Whether you wear your braids or twists loose or pulled up, we’ll plan the length and parting around it. We’ll check the tension as we go, especially around your hairline." aria-pressed="false">
+                    <img class="aspect-[260/116] w-full object-cover" src="./assets/service-protective.webp" alt="">
+                  </button>
+                  <button class="relative min-w-0 flex-1 cursor-pointer overflow-hidden rounded-[16px] border-2 border-cream/40 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream sm:border-[3px]" type="button" data-feature-select aria-label="Silk presses" data-title="Silk presses" data-booking-service="silk-presses" data-page="{{ serviceUrls['silk-presses'] }}" data-price="Starting at $85" data-position="50% 70%" data-description="After a wash and blow-dry, we’ll press your hair in small sections for a smooth finish that still moves. Choose sleek, straight ends or a soft bend." aria-pressed="false">
+                    <img class="aspect-[260/116] w-full object-cover object-[50%_70%]" src="./assets/service-silk.webp" alt="">
+                  </button>
+                  <button class="relative min-w-0 flex-1 cursor-pointer overflow-hidden rounded-[16px] border-2 border-cream/40 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream sm:border-[3px]" type="button" data-feature-select aria-label="Cuts &amp; trims" data-title="Cuts &amp; trims" data-booking-service="cuts-and-trims" data-page="{{ serviceUrls['cuts-and-trims'] }}" data-price="Starting at $65" data-description="Growing out your curls or ready for a new shape? We’ll show you exactly how much we’d trim and talk through where the layers will fall before we make the first cut." aria-pressed="false">
+                    <img class="aspect-[260/116] w-full object-cover object-[50%_40%]" src="./assets/hero-salon.webp" alt="">
+                  </button>
+                </div>
+              </div>
+            </section>
+            <div data-feature-dots class="absolute inset-x-0 top-full flex justify-start px-4 sm:justify-center" role="group" aria-label="Featured service slides">
+              <button data-feature-dot data-carousel-dot type="button" aria-label="Slide 1 of 4, Starter locs" aria-current="true"><span></span></button>
+              <button data-feature-dot data-carousel-dot type="button" aria-label="Slide 2 of 4, Protective styles" aria-current="false"><span></span></button>
+              <button data-feature-dot data-carousel-dot type="button" aria-label="Slide 3 of 4, Silk presses" aria-current="false"><span></span></button>
+              <button data-feature-dot data-carousel-dot type="button" aria-label="Slide 4 of 4, Cuts &amp; trims" aria-current="false"><span></span></button>
+            </div>
+          </div>
+        </div>
+        <div data-services-footer class="relative z-2 mx-auto mt-1 flex max-w-[1440px] justify-end px-4 sm:px-8">
+          <a class="inline-flex min-h-8 items-center gap-2 text-sm text-ink underline underline-offset-4" href="./hair-services.html">See all of our services <span data-icon="up-right" aria-hidden="true">↗</span></a>
+        </div>
+      </section>

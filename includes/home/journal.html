@@ -1,0 +1,11 @@
+        <section id="studio-journal" class="site-wrap mt-section" aria-labelledby="studio-journal-title">
+          <div data-reveal class="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="studio-journal-title" class="type-section">What’s happening at Caez.</h2>
+            <a class="btn studio-btn sm:w-[227px]" href="./blog.html">Explore our journal <span data-icon="right" aria-hidden="true">→</span></a>
+          </div>
+          <div class="story-grid md:grid-cols-3">
+            {% for post in posts.slice(0, 3) %}
+              {% include "blog/story.html" %}
+            {% endfor %}
+          </div>
+        </section>

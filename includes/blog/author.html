@@ -1,0 +1,26 @@
+<div class="site-wrap">
+  <a href="./blog.html" class="inline-flex items-center gap-2 hover:text-clay">{{ icon('back') }} Studio Journal</a>
+  <header data-reveal class="mt-block grid items-start gap-copy sm:grid-cols-[auto_1fr] sm:gap-x-block lg:grid-cols-[auto_1fr_auto]">
+    <div class="size-24 shrink-0 overflow-hidden rounded-full sm:size-28">{% include "blog/portrait.html" %}</div>
+    <div>
+      <h1 class="type-display">{{ author.name }}</h1>
+      <p class="mt-copy max-w-[55ch] type-lead">{{ author.bio }}</p>
+    </div>
+    {% if author.links and author.links.length %}
+    <nav aria-label="Links for {{ author.name }}" class="flex flex-wrap gap-x-6 sm:col-start-2 lg:col-start-3 lg:flex-col lg:gap-y-2 lg:self-center xl:mr-12">
+      {% for link in author.links %}
+      <a href="{{ link.url }}" class="group/link inline-flex min-h-11 items-center gap-3 text-lg hover:text-clay">
+        {{ icon(link.icon) }} {{ link.label }}
+        <span class="ml-auto pl-2 motion-safe:transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5">{{ icon('arrow') }}</span>
+      </a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+  </header>
+  <section class="mt-section border-t border-ink/20 pt-block">
+    <h2 class="type-section">Articles by {{ author.name }}</h2>
+    <div class="story-grid md:grid-cols-2 lg:grid-cols-3">
+      {% for post in posts %}{% include "blog/story.html" %}{% endfor %}
+    </div>
+  </section>
+</div>

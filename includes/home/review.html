@@ -1,0 +1,46 @@
+        <section id="studio-review" class="site-wrap mt-section" aria-labelledby="studio-review-title" aria-roledescription="carousel">
+          <div data-reveal class="relative overflow-hidden rounded-[32px] bg-sand">
+            <svg class="pointer-events-none absolute size-0" aria-hidden="true" focusable="false">
+              <defs>
+                <clipPath id="testimonial-image-clip" clipPathUnits="objectBoundingBox">
+                  <path transform="scale(0.00152671756 0.00200803213)" d="M469.309 406.501C407.798 512.205 438.204 621.969 429.809 642.501L-19 741.5L-41 -29.3577L553.309 -76.4993C547.309 -34.9998 490.754 44.5012 513.809 161.502C544.944 319.502 520.809 318.001 469.309 406.501Z"/>
+                </clipPath>
+              </defs>
+            </svg>
+            <div data-review-media style="--review-clip: url(#testimonial-image-clip)" class="relative aspect-[4/3] overflow-hidden sm:aspect-video lg:absolute lg:inset-y-0 lg:left-0 lg:aspect-auto lg:w-[47.6%]">
+              {% for review in page.reviews %}
+              <img data-review-photo aria-hidden="{{ 'false' if loop.first else 'true' }}" class="absolute inset-0 size-full object-cover object-[center_30%] lg:object-[center_13%]" src="./assets/{{ review.photo }}" {% if review.position %}style="object-position: {{ review.position }}"{% endif %} loading="lazy" alt="">
+              {% endfor %}
+            </div>
+            <div class="relative p-6 sm:p-10 lg:flex lg:min-h-[498px] lg:flex-col lg:justify-center lg:pl-[41.8%] xl:pr-16">
+              <h2 id="studio-review-title" class="relative z-1 type-section">Your style,<br>how you want it.</h2>
+              <img class="pointer-events-none absolute top-8 right-8 hidden opacity-90 sm:block xl:right-[74px]" src="./assets/testimonial-quote.svg" width="169" height="125" alt="">
+              <div data-review-stack class="relative z-1 mt-copy grid items-center">
+                {% for review in page.reviews %}
+                <figure data-review-copy aria-hidden="{{ 'false' if loop.first else 'true' }}">
+                  <blockquote data-review-quote class="max-w-[734px] font-serif text-[clamp(1.125rem,1.7vw,1.5rem)]/snug italic">{{ review.quote }}</blockquote>
+                  <figcaption class="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+                      <span data-review-name class="font-serif text-xl font-bold">{{ review.name }}</span>
+                      <span class="h-5 w-px bg-ink/40" aria-hidden="true"></span>
+                      <span data-review-service class="font-switzer text-base">{{ review.service }}</span>
+                    </div>
+                    <span role="img" class="flex items-center gap-2 font-switzer text-lg" aria-label="5 out of 5 stars">5.0 <span class="text-[22px] leading-none tracking-[-0.07em] text-[#ac711d]" aria-hidden="true">★★★★★</span></span>
+                  </figcaption>
+                </figure>
+                {% endfor %}
+              </div>
+              <div class="mt-5 flex items-center gap-1" role="group" aria-label="Review controls">
+                {% for review in page.reviews %}
+                <button data-review-dot type="button" aria-label="Show review {{ loop.index }} of {{ loop.length }}" aria-current="{{ 'true' if loop.first else 'false' }}"><span></span></button>
+                {% endfor %}
+                <button data-review-toggle type="button" aria-label="Pause reviews" class="grid size-9 cursor-pointer place-items-center rounded-full text-ink/70 hover:text-ink">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path data-pause d="M4 2h3v12H4zM10 2h3v12h-3z"/>
+                    <path data-play d="M4 2l10 6-10 6z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "Contact | Caez Studio",
+    "description": "Get in touch with Caez Studio in Chicago about your hair, an appointment, bridal styling, careers or collaborations. Find studio hours and directions."
+  },
+  "chrome": {},
+  "contact": {
+    "mainStudio": "lincoln-park",
+    "intro": "Thinking about starting locs, switching up your cut or booking a few people together? Tell us what you have in mind.",
+    "topics": ["Service question", "Appointment request", "Existing appointment", "Bridal or group booking", "Careers", "Press or collaboration", "Something else"],
+    "faq": {"title": "Ask before you", "accent": "sit down.", "contact": "Ask a stylist"},
+    "questions": [
+      {"question": "What if I’m not sure which service to book?", "answer": "Tell us how you usually wear your hair, what you’d like to change and any recent colour or chemical treatments. We’ll help you choose a service or suggest a consultation."},
+      {"question": "How do I change an appointment?", "answer": "Call the studio where you booked, especially if your visit is today. Have your appointment date and stylist’s name handy."},
+      {"question": "Can I send reference photos?", "answer": "Include a link to your photos in the message. A recent photo of your hair and one of the look you like are a great starting point."}
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Protective styles | Caez Studio",
+    "description": "Book a protective style at Caez Studio. Learn how to prepare, what your appointment includes and how to care for your hair between visits."
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "service": {
+    "layout": "three-column",
+    "title": "Protective",
+    "accent": "styles",
+    "image": "service-protective.webp",
+    "alt": "A stylist sectioning hair for a protective style",
+    "description": "Braids and twists that give you a break from daily styling. We’ll choose a pattern, part size and length around how you like to wear your hair.",
+    "price": "Starting at $150",
+    "duration": "2–5 hours",
+    "booking": "Book protective styles",
+    "included": "Your appointment includes a consultation, wash, detangling and styling. We’ll confirm the final cost and timing before we start, based on the length, section size and amount of added hair.",
+    "questions": [
+      {
+        "question": "Should I bring braiding hair?",
+        "answer": "We stock natural shades. If you want a specific colour or blend, send us a reference photo before you book so we can check what’s available."
+      },
+      {
+        "question": "Can I come in with my old braids?",
+        "answer": "Please take out your previous style before you arrive. That leaves time for us to wash, detangle and style your hair during your appointment."
+      },
+      {
+        "question": "How do I keep my parts neat overnight?",
+        "answer": "Tie a satin scarf around the roots before bed. For longer braids, gather the ends loosely inside a bonnet."
+      }
+    ],
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "email": "book@yoursalon.hair",
+      "contact": "Ask a stylist"
+    },
+    "href": "./index.html?preview=booking",
+    "heading": "What to expect at your visit",
+    "items": [
+      {
+        "name": "Planning your look",
+        "pattern": "twist",
+        "description": "Bring a photo of a look you like. Tell us how you usually wear your hair so we can plan the parting and length around your routine."
+      },
+      {
+        "name": "In the chair",
+        "pattern": "cornrow",
+        "description": "We’ll wash and detangle your hair, then work in sections. We’ll check how the first few sections feel so we can adjust the tension as we go."
+      },
+      {
+        "name": "Caring for your hair",
+        "pattern": "braid",
+        "description": "Before you leave, we’ll show you how to wrap your hair at night and keep your parts neat. We’ll also talk through when to take the style down."
+      }
+    ],
+    "alignRight": true
+  }
+}

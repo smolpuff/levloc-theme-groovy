@@ -1,0 +1,41 @@
+<div id="contactForm" data-reveal="fade" class="relative scroll-mt-28 studio-panel">
+  <form data-main="{{ page.contact.mainStudio }}" aria-labelledby="message-title" method="dialog">
+    <h2 id="message-title" class="type-subhead">Write to the studio</h2>
+    <p class="mt-3">Changing a booking? <a href="./locations.html" class="underline underline-offset-4 hover:text-clay">Call your studio</a> for the quickest reply.</p>
+    <div class="mt-block grid gap-5 sm:grid-cols-2">
+      <label class="sm:col-span-2">Your name<input name="guest" autocomplete="name" maxlength="100" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+      <label>Phone <span class="font-normal text-ink/70">(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+      {% for field, title in [['studio', 'Who’s it for?'], ['topic', 'What’s it about?']] %}
+      <div class="min-w-0">
+        <label id="contact-{{ field }}-label" for="contact-{{ field }}">{{ title }}</label>
+        <select class="select" id="contact-{{ field }}" name="{{ field }}">
+          {% if field == 'studio' %}
+          <option value="">Caez Studio team</option>
+          {% for studio in locations %}<option value="{{ studio.id }}">{{ studio.name }}</option>{% endfor %}
+          {% else %}
+          {% for topic in page.contact.topics %}<option>{{ topic }}</option>{% endfor %}
+          {% endif %}
+        </select>
+        <details class="dropdown journal-filter contact-picker hidden" name="contact-fields">
+          <summary aria-labelledby="contact-{{ field }}-label chosen-{{ field }}">
+            <span class="truncate" id="chosen-{{ field }}"></span>
+            <img class="ml-auto shrink-0" src="./assets/chevron.svg" width="12" alt="">
+          </summary>
+          <ul class="dropdown-content menu" aria-label="{{ title }}"></ul>
+        </details>
+      </div>
+      {% endfor %}
+      <label class="sm:col-span-2">Message<textarea name="message" rows="5" maxlength="1500" required placeholder="How can we help?"></textarea></label>
+    </div>
+    <button type="submit" class="btn studio-btn mt-copy w-full"><span>Send message</span> <span data-icon="right">→</span></button>
+  </form>
+  <div data-ready hidden class="absolute inset-0 flex-col items-center justify-center gap-5 p-8 text-center">
+    <svg class="size-20 text-clay" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="40" cy="40" r="38"/><path d="M22 41l12 12 24-27" pathLength="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <h2 tabindex="-1" class="type-section outline-none">Message sent</h2>
+    <p class="max-w-xs text-lg">Thanks for getting in touch. We’ll get back to you soon.</p>
+    <button type="button" class="cursor-pointer underline underline-offset-4 hover:text-clay">Send another message</button>
+  </div>
+</div>

@@ -1,0 +1,34 @@
+{
+  "view": "press",
+  "chrome": {},
+  "meta": {
+    "title": "An open chair at Caez Studio | The Neighborhood Edit",
+    "description": "Four stylists at Caez Studio answer questions from the neighborhood at a Sunday open house."
+  },
+  "interviews": [
+    {
+      "slug": "nia-brooks",
+      "name": "Nia Brooks",
+      "question": "Where should my first loc sit?",
+      "answer": "Nia handed a visitor a mirror and asked her to tuck her hair behind her ear. “See where your fingers went? That’s where I’d start looking at the part.” She clipped two small sections back so the visitor could compare how each one framed her face."
+    },
+    {
+      "slug": "brian-caeser",
+      "name": "Brian Caeser",
+      "question": "Should I bring a picture of my last cut?",
+      "answer": "Brian’s pick was a photo from six weeks after the appointment. “Show me the day you started pinning one side back,” he said. “That tells me where the weight came back first.”"
+    },
+    {
+      "slug": "jordan-ellis",
+      "name": "Jordan Ellis",
+      "question": "How long is too long for braids?",
+      "answer": "Jordan passed around two bundles of braiding hair and asked the group to hold them at the crown. “If you wear a high bun to work, you’re going to feel every extra inch up there.” A few people changed their minds about waist length."
+    },
+    {
+      "slug": "simone-reed",
+      "name": "Simone Reed",
+      "question": "Can you show me how to wrap a silk press again?",
+      "answer": "Simone pulled up a second chair and turned it toward the mirror. This time the guest held the brush. “I can do it for you in a minute,” Simone said. “But I’m not going to be in your bathroom at eleven tonight.”"
+    }
+  ]
+}

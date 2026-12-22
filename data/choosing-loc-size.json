@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Choosing the size of your starter locs | Caez Studio",
+    "description": "Two parts can look identical at the scalp and make very different locs. Here’s what to look for when your stylist shows you the first row."
+  },
+  "chrome": {},
+  "article": {
+    "lines": [
+      "Choosing the size",
+      "of your starter locs"
+    ],
+    "title": "Choosing the size of your starter locs",
+    "date": "2026-12-18",
+    "category": "In the chair",
+    "image": "featured-locs.webp",
+    "position": "50% 48%",
+    "service": "starter-locs",
+    "label": "Explore starter locs",
+    "sections": [
+      {
+        "id": "reference",
+        "heading": "Start with a photo you love",
+        "paragraphs": [
+          "When you show us a photo of someone with locs, the first thing we’ll ask is what caught your eye. Maybe you like how the ends sit at the jaw, or how much of the scalp you can see between rows. Those are different requests, even when they come from the same photo.",
+          "It helps to bring a picture of the style worn down and another with the hair tied back. We can see where the part falls and how the front row frames the face."
+        ],
+        "toc": "Reference photos"
+      },
+      {
+        "id": "parts",
+        "heading": "Look at the hair inside each part",
+        "paragraphs": [
+          "Picture two squares of the same size, one near your temple and one at the crown. Depending on how densely your hair grows, one square might hold quite a bit more hair. That changes the thickness of the twist you see in the mirror.",
+          "We’ll usually show you a couple of options on your own hair. Look at the base, then follow the twist out to the end. A fresh coil gives you a starting point. Its shape will change as the strands settle together."
+        ],
+        "toc": "Part size"
+      },
+      {
+        "id": "first-row",
+        "heading": "Pause after the first row",
+        "paragraphs": [
+          "This is the easiest time to ask for a change. Hold the mirror at arm’s length and look at the row as a whole. If you like a deep side part or wear your hair swept back for work, show us where you want it to go.",
+          "Before we move on, these are three useful questions to ask in the chair."
+        ],
+        "list": [
+          "Can I see two part sizes next to each other?",
+          "Where will my usual part fall when I wear my hair down?",
+          "How much time should I set aside for a retwist?"
+        ],
+        "toc": "The first row"
+      },
+      {
+        "id": "routine",
+        "heading": "Think ahead to your retwists",
+        "paragraphs": [
+          "Smaller sections generally mean more individual locs to work through at a maintenance visit. If you’re choosing between two sizes you like equally, talk through what each would mean for your calendar.",
+          "Take a picture of the finished parting before you leave. At your next appointment you’ll have a record of where you started, even if the lines have softened and the roots look completely different."
+        ],
+        "toc": "Retwists"
+      }
+    ],
+    "author": "nia-brooks",
+    "photo": {
+      "image": "service-protective.webp",
+      "alt": "A stylist separating a section of hair near the crown."
+    }
+  }
+}

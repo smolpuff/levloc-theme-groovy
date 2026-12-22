@@ -1,0 +1,4 @@
+<div {% if processArrows %}data-process-arrows {% endif %}class="flex gap-3.5">
+  <button {% if not processArrows %}data-feature-prev {% endif %}class="btn btn-circle size-11 shadow-none" data-carousel-arrow="previous" type="button" aria-label="Previous {{ 'step' if processArrows else 'service' }}"><img src="./assets/feature-arrow-prev.svg" width="21" height="12" alt=""></button>
+  <button {% if not processArrows %}data-feature-next {% endif %}class="btn btn-circle size-11 shadow-none" data-carousel-arrow="next" type="button" aria-label="Next {{ 'step' if processArrows else 'service' }}"><img src="./assets/feature-arrow-next.svg" width="21" height="12" alt=""></button>
+</div>

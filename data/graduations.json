@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Graduation styling | Caez Studio",
+    "description": "You’ll wear the cap for the ceremony and probably take it off for photos. Let’s plan a style you like both ways."
+  },
+  "chrome": {},
+  "service": {
+    "layout": "steps",
+    "accent": "styling",
+    "image": "hero-salon.webp",
+    "alt": "Stylist working with a client at the salon",
+    "description": "You’ll wear the cap for the ceremony and probably take it off for photos. Let’s plan a style you like both ways.",
+    "booking": "Book graduation hair",
+    "price": "Price by consultation",
+    "heading": "The cap test",
+    "included": "If you already have your cap, bring it with you. We’ll check how it sits before we finish the front and sides.",
+    "items": [
+      {
+        "name": "Find the fit",
+        "description": "Try on the cap so we can see where the band sits and how much space you have at the crown."
+      },
+      {
+        "name": "Frame your face",
+        "description": "Pick the pieces you want to show under the brim. We’ll shape the sides and ends around the collar of your gown."
+      },
+      {
+        "name": "After the ceremony",
+        "description": "Practise lifting the cap off without catching your hair. We’ll show you how to refresh the front for photos."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What if I don’t have my cap yet?",
+        "answer": "A photo of the cap and gown helps. We can leave the crown flexible so you can adjust it later."
+      },
+      {
+        "question": "Can I wear braids under a cap?",
+        "answer": "Yes. We’ll talk through braid size and parting so you have room underneath the band."
+      },
+      {
+        "question": "Can I book with friends?",
+        "answer": "Tell us how many people are coming and when you need to leave for the ceremony. We’ll check which times work."
+      }
+    ],
+    "title": "Graduation",
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "contact": "Ask a stylist"
+    }
+  }
+}

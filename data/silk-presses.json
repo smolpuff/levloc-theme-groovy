@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Silk presses | Caez Studio",
+    "description": "A smooth finish with movement, from a straight centre part to soft, rounded ends. We’ll shape your press around how you want to wear it."
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "service": {
+    "layout": "side-stack",
+    "title": "Silk",
+    "accent": "presses",
+    "image": "service-silk.webp",
+    "alt": "",
+    "description": "A smooth finish with movement, from a straight centre part to soft, rounded ends. We’ll shape your press around how you want to wear it.",
+    "price": "Starting at $85",
+    "booking": "Book a silk press",
+    "href": "./index.html?preview=booking",
+    "heading": "Your silk press",
+    "included": "Show us where you like your part and how much volume you want at the roots. We’ll check the finish with you before you leave.",
+    "items": [
+      {
+        "name": "Wash and prep",
+        "description": "We’ll cleanse, condition and detangle your hair in sections before applying heat protectant."
+      },
+      {
+        "name": "Blow-dry and press",
+        "description": "We’ll stretch your hair with a blow-dryer, then work through small sections with a flat iron."
+      },
+      {
+        "name": "Finish and wrap",
+        "description": "Choose straight ends or a soft bend. We’ll show you how to wrap your hair to keep that shape overnight."
+      }
+    ],
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "email": "book@yoursalon.hair",
+      "contact": "Ask a stylist"
+    },
+    "questions": [
+      {
+        "question": "Does a silk press change my curl pattern?",
+        "answer": "A silk press is a temporary heat style. It doesn’t use a chemical relaxer. Tell us about any previous heat damage before we start."
+      },
+      {
+        "question": "Can I add a trim?",
+        "answer": "Mention the trim when you book so we can plan the extra time and confirm the price with you."
+      },
+      {
+        "question": "How do I keep the finish overnight?",
+        "answer": "Wrap your hair around your head and secure it with a satin scarf. A shower cap helps keep steam away in the morning."
+      }
+    ]
+  }
+}

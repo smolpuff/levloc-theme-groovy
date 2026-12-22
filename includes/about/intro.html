@@ -1,0 +1,16 @@
+<section class="site-wrap">
+  <div class="grid items-center gap-copy lg:grid-cols-2 lg:gap-column">
+    <h1 data-reveal="left" class="type-display">{{ page.title }}</h1>
+    <p data-reveal class="lg:[--reveal-delay:80ms] max-w-[621px] type-lead">{{ page.summary }}</p>
+  </div>
+  <div data-reveal class="lg:[--reveal-delay:140ms] relative mt-block w-full aspect-[1377/331] min-h-52 overflow-hidden rounded-[32px]">
+    <img class="absolute size-full object-cover" src="./assets/featured-locs.webp" alt="A stylist working on locs">
+    <div class="absolute inset-0 bg-[#0c141c]/30 bg-[linear-gradient(298deg,#0c141c_10%,#0c141ce6_35%,transparent_65%)]"></div>
+  </div>
+  <div class="mt-section grid gap-copy lg:grid-cols-2 lg:gap-column">
+    <h2 data-reveal="left" class="max-w-[525px] type-section">A salon experience built <em>around</em> you</h2>
+    <div data-reveal="right" class="space-y-copy type-support max-w-[60ch]">
+      {% for paragraph in page.intro %}<p>{{ paragraph }}</p>{% endfor %}
+    </div>
+  </div>
+</section>

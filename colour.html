@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.meta.description %}<meta name="description" content="{{ page.meta.description }}">{% endif %}
+    <title>{{ page.meta.title }}</title>
+    <link rel="stylesheet" href="./assets/header.css">
+    <script defer src="./src/header.js"></script>
+    <script defer src="./src/reveals.js"></script>
+  </head>
+  <body id="top" class="min-h-screen bg-cream text-ink">
+    {% include "header.html" %}
+    <main class="pt-page">
+      {% set service = page.service %}
+      <div class="site-wrap">
+        {% include "service-detail/intro.html" %}
+        {% include "service-detail/styles.html" %}
+        {% if service.questions and service.questions.length %}{% include "service-detail/faq.html" %}{% endif %}
+      </div>
+    </main>
+    {% include "footer.html" %}
+  </body>
+</html>

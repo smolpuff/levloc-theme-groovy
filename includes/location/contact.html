@@ -1,0 +1,25 @@
+<div id="studio-contact" class="site-wrap mt-section grid scroll-mt-24 gap-section lg:grid-cols-2 lg:gap-x-column lg:gap-y-copy">
+  <section class="lg:row-span-3 lg:grid lg:grid-rows-subgrid" data-reveal="left">
+    <h2 class="type-section text-balance">{{ studio.contact.heading[0] }} {{ studio.contact.heading[1] }}</h2>
+    <div class="mt-copy lg:mt-0">
+      <p class="type-support">{{ studio.contact.description }}</p>
+      <address class="mt-copy flex flex-col items-start gap-3 text-xl not-italic">
+      <span>{{ studio.address }}</span>
+      <a href="tel:{{ studio.telephone }}" class="underline underline-offset-4 hover:text-clay">{{ studio.phone }}</a>
+      <a href="./contact.html?studio={{ studio.id }}" class="break-all underline underline-offset-4 hover:text-clay">Contact {{ studio.name }}</a>
+      </address>
+    </div>
+    <p class="mt-copy self-center text-sm text-ink/75 lg:mt-0">{{ studio.contact.note }}</p>
+  </section>
+  <section class="lg:row-span-3 lg:grid lg:grid-rows-subgrid" data-reveal="right">
+    <h2 class="type-section text-balance">{{ studio.before.heading[0] }}<br>{{ studio.before.heading[1] }}</h2>
+    <div class="mt-copy space-y-copy type-support lg:mt-0">
+      {% for copy in studio.before.paragraphs %}<p>{{ copy }}</p>{% endfor %}
+    </div>
+    <div class="mt-copy flex flex-wrap gap-x-7 lg:mt-0">
+      {% for link in studio.before.links %}
+      <a class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-clay" href="{{ link.href }}">{{ link.label }} <span data-icon="right" aria-hidden="true">→</span></a>
+      {% endfor %}
+    </div>
+  </section>
+</div>

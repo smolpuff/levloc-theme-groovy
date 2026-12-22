@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Hair colour | Caez Studio",
+    "description": "From a root touch-up to a change of shade, we’ll plan your colour around your starting point and how often you want to come back."
+  },
+  "chrome": {
+    "studio": "The Studio"
+  },
+  "cta": {
+    "button": "Book your first visit"
+  },
+  "service": {
+    "layout": "two-column",
+    "title": "Hair",
+    "accent": "colour",
+    "image": "featured-occasions.jpg",
+    "alt": "",
+    "description": "From a root touch-up to a change of shade, we’ll plan your colour around your starting point and how often you want to come back.",
+    "price": "Price by consultation",
+    "booking": "Ask about colour",
+    "href": "./index.html?preview=booking",
+    "heading": "Choosing your shade",
+    "included": "Bring a photo in natural light and tell us what colour you’ve used before, including anything you applied at home.",
+    "items": [
+      {
+        "name": "Refresh your colour",
+        "description": "We’ll compare your roots with the rest of your hair and talk about where you’d like to bring back depth or brightness."
+      },
+      {
+        "name": "Change your look",
+        "description": "We’ll look at your reference photos together and explain which tones we can work towards in one visit and which may take longer."
+      }
+    ],
+    "faq": {
+      "title": "Ask before you",
+      "accent": "sit down.",
+      "email": "book@yoursalon.hair",
+      "contact": "Ask a stylist"
+    },
+    "questions": [
+      {
+        "question": "Can I book if I’ve used box dye?",
+        "answer": "Tell us the shade and when you last used it. A photo of the box helps us understand your colour history."
+      },
+      {
+        "question": "Can I go lighter in one visit?",
+        "answer": "That depends on your current colour and what’s already on your hair. We’ll discuss the steps and cost before you decide."
+      },
+      {
+        "question": "What should I bring?",
+        "answer": "Bring a few examples of shades you like. It helps to include one you want to avoid, too."
+      }
+    ]
+  }
+}

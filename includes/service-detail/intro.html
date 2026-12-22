@@ -1,0 +1,23 @@
+<section class="grid items-center gap-block lg:grid-cols-[45%_1fr] lg:gap-column">
+  <div data-reveal="left" class="min-w-0 lg:py-12">
+    <h1 class="type-display"><span class="[display:inline-block] max-w-full">{{ service.title }}</span>{% if service.accent %} <em class="max-lg:[display:inline-block] max-w-full lg:block">{{ service.accent }}</em>{% endif %}</h1>
+    <p class="mt-copy max-w-[46ch] type-lead">{{ service.description }}</p>
+    {% if service.price %}
+    <div class="mt-copy flex flex-wrap items-center gap-x-5 gap-y-2">
+      <span class="font-serif text-2xl">{{ service.price }}</span>
+      {% if service.duration %}<span class="text-lg">{{ service.duration }}</span>{% endif %}
+    </div>
+    {% endif %}
+    <a href="#booking" aria-haspopup="dialog" aria-controls="booking" data-hero-booking class="btn hero-btn relative mt-block overflow-hidden">
+      {{ service.booking }} <span data-icon="right" aria-hidden="true">→</span>
+    </a>
+  </div>
+  <div data-service-image data-reveal class="{% if page.catalog == 'services' or booking.service in serviceUrls %}max-lg:order-first {% endif %}lg:[--reveal-delay:100ms] relative overflow-hidden rounded-[32px] rounded-br-none lg:h-full">
+    <img class="aspect-[6/5] w-full object-cover lg:absolute lg:size-full {{ 'object-right' if service.alignRight else 'object-center' }}" src="./assets/{{ service.image }}" alt="{{ service.alt }}" fetchpriority="high">
+    <div data-hero-corner class="absolute right-0 bottom-0 rounded-tl-[40px] bg-cream pt-3 pl-3 sm:rounded-tl-[50px] sm:pt-4 sm:pl-4">
+      <a href="#details" class="grid size-14 place-items-center rounded-full border border-ink bg-cream hover:bg-sand focus-visible:bg-sand sm:size-17" aria-label="View service details">
+        <img data-icon="down" src="./assets/services-down.svg" width="16" height="21" alt="">
+      </a>
+    </div>
+  </div>
+</section>

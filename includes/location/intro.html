@@ -1,0 +1,17 @@
+<section class="site-wrap" aria-labelledby="studio-name">
+  <div data-reveal="fade" class="relative isolate flex aspect-[2/1] items-end overflow-hidden rounded-[24px] rounded-bl-none sm:aspect-[3/1] sm:rounded-[32px] sm:rounded-bl-none lg:aspect-[4.5/1]">
+    <img class="absolute inset-0 -z-1 size-full object-cover" style="object-position: {{ studio.heroPosition or 'center' }}" src="./assets/{{ studio.image }}" alt="{{ studio.imageAlt }}" fetchpriority="high">
+    <h1 id="studio-name" data-studio-name class="relative -mb-0.5 -ml-0.5 rounded-tr-[28px] pb-0.5 pl-0.5 bg-cream pt-3 pr-5 type-overlay shadow-[-2px_2px_var(--color-cream)] sm:pt-5 sm:pr-8">{{ studio.name }}</h1>
+  </div>
+  <div data-reveal class="lg:[--reveal-delay:100ms] mt-copy grid gap-copy sm:grid-cols-[1fr_auto] lg:gap-x-column lg:grid-cols-[1fr_1.3fr_auto]">
+    <div>
+      <address class="type-intro not-italic">{{ studio.address }}</address>
+      <a class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-clay" href="#visit">Map &amp; hours <span data-icon="down" aria-hidden="true">↓</span></a>
+    </div>
+    <p class="max-w-[48ch] type-intro text-[#15272e] sm:col-start-1 lg:col-start-2">{{ studio.description }}</p>
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-1 sm:col-start-2 sm:row-span-2 sm:row-start-1 sm:flex-col lg:col-start-3 lg:row-span-1">
+      <a class="btn hero-btn" href="#booking" aria-haspopup="dialog" aria-controls="booking" data-booking-studio="{{ studio.id }}">{{ studio.intro.bookLabel }} <span data-icon="right" aria-hidden="true">→</span></a>
+      <a class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-clay" href="./contact.html?studio={{ studio.id }}#contactForm">{{ studio.intro.contactLabel }}</a>
+    </div>
+  </div>
+</section>

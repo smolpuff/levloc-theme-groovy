@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Occasion styling | Caez Studio",
+    "description": "From a veil fitting to a graduation cap, tell us what you’ll be wearing and when you need to be ready. We’ll plan the hair around it."
+  },
+  "chrome": {},
+  "service": {
+    "accent": "styling",
+    "image": "featured-occasions.jpg",
+    "alt": "A stylist getting a client ready in the studio",
+    "description": "From a veil fitting to a graduation cap, tell us what you’ll be wearing and when you need to be ready. We’ll plan the hair around it.",
+    "booking": "Book an appointment",
+    "title": "Occasion"
+  },
+  "catalog": "occasions"
+}

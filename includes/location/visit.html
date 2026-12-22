@@ -1,0 +1,28 @@
+{% set visit = studio.visit %}
+<section id="visit" class="mt-section scroll-mt-24" aria-labelledby="visit-heading">
+  <div data-map-stage class="relative isolate">
+    <div data-neighborhood data-reveal="fade" class="overflow-hidden bg-sand">
+      <img class="absolute top-1/2 left-1/2 w-[max(1500px,140%)] max-w-none -translate-1/2" src="./assets/{{ studio.map }}" alt="{{ visit.mapTitle }}" width="2400" height="1500">
+      <a href="https://www.openstreetmap.org/?mlat={{ studio.latitude }}&amp;mlon={{ studio.longitude }}#map=15/{{ studio.latitude }}/{{ studio.longitude }}" data-map-marker class="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-[77px] flex-col items-center text-center" aria-label="Explore {{ studio.name }} on OpenStreetMap">
+        <span class="relative grid size-16 -rotate-45 place-items-center rounded-full rounded-bl-none bg-ink shadow-lg">
+          <span class="rotate-45 font-serif text-4xl text-cream italic">C</span>
+        </span>
+        <span class="mt-5 inline-flex items-center gap-2 rounded-full bg-cream px-4 py-1.5 font-serif text-xl whitespace-nowrap">{{ studio.name }} <span data-icon="up-right" class="text-base" aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+    <div data-map-copy data-reveal="fade" class="lg:[--reveal-delay:100ms]">
+      <h2 id="visit-heading" class="type-subhead">{{ visit.heading }}</h2>
+      <dl class="my-copy space-y-3">
+        {% for group in visit.schedule %}
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-lg/7">
+          <dt>{{ group.days }}</dt>
+          <dd class="font-medium tabular-nums">{{ group.time }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+      <p class="text-base/6 text-ink/80">{{ visit.hoursNote }}</p>
+      <a href="{{ visit.directionsUrl }}" class="btn studio-btn mt-copy">{{ visit.directionsLabel }} <span data-icon="up-right" aria-hidden="true">↗</span></a>
+      <p class="mt-4 text-sm/5 text-ink/75">{{ visit.mapCaption }}</p>
+    </div>
+  </div>
+</section>
